@@ -15,7 +15,7 @@ exclude: false
         <div class="avatar-text">
             Hi, I'm <a href="https://duckduckgo.com/?q=nazmul+idris&ia=web">
             Naz</a> 😃, a <strong>Rustacean 🦀, Systems Engineering Leader &amp; Founder</strong>
-            building next-generation terminal platforms and developer tooling for the AI &amp; cloud era.
+            crafting local-first terminal platforms, products, and developer tooling built around data sovereignty and privacy.
             Also an ex-Googler,
             <a href="https://github.com/r3bl-org/r3bl-open-core/" target="_blank">maintainer</a>,
             designer, leader, HsingI-er, racer, storyteller.
@@ -35,8 +35,8 @@ exclude: false
 ## My story
 
 I am equally comfortable architecting low-latency systems and writing production code,
-defining product vision and go-to-market execution, and building cultures of
-engineering excellence.
+defining product vision and go-to-market execution, and building cultures of engineering
+excellence.
 
 Across my 30-year tech career (hands-on software engineering throughout, alongside 10+
 concurrent years in founder and executive leadership), I've operated across desktop, web,
@@ -45,29 +45,31 @@ TRNQL ($1.5M raised) to optimizing performance, latency, and thread safety at sc
 Google's Android Studio IDE platform team, I've consistently built products from first
 commit to production scale, to product sunset.
 
-For me technical depth and leadership don't belong in separate silos. The best architectural
-decisions are grounded in product requirements stemming from user needs, and the best
-product visions are grounded in deep systems understanding. I build high-performance
-infrastructure and lead teams that turn ambitious ideas into reliable, production-grade
-reality that delivers genuine value.
+For me technical depth and leadership don't belong in separate silos. The best
+architectural decisions are grounded in product requirements stemming from user needs, and
+the best product visions are grounded in deep systems understanding. I build
+high-performance infrastructure and lead teams that turn ambitious ideas into reliable,
+production-grade reality that delivers genuine value.
 
 ## What I'm Building at R3BL
 
-```
+<!-- prettier-ignore-start -->
+<pre style="border: none; background: transparent; padding: 0;"><span style="color: #FD2F53; background: linear-gradient(90deg, #FD2F53, #057FF1); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; font-family: monospace; font-weight: bold; line-height: 1.2;">
 ██████╗  ██████╗  ██████╗
 ██╔══██╗██╔═══██╗██╔════╝
 ██████╔╝██║   ██║██║
 ██╔══██╗██║   ██║██║
 ██║  ██║╚██████╔╝╚██████╗
-╚═╝  ╚═╝ ╚═════╝  ╚═════╝
-```
+╚═╝  ╚═╝ ╚═════╝  ╚═════╝</span></pre>
+<!-- prettier-ignore-end -->
 
 <!-- BEGIN: SNIPPET narrative_arc -->
-Despite the massive rise of autonomous coding agents and remote cloud VM administration,
+
+Despite the massive rise of autonomous coding agents and remote SSH / VM workflows,
 terminal UI and foundational primitives have largely stagnated since the 1990s.
 
-I am reimagining the terminal for this era, to address the needs of LLM harnesses and
-ergonomic remote cloud VM admin.
+I am reimagining the terminal to bring rich, human-centered UX and headless virtualization
+to local-first and remote SSH workflows.
 
 The first thing I am doing is creating better primitives
 ([`r3bl-open-core` aka `ROC`](https://github.com/r3bl-org/r3bl-open-core)) from the ground
@@ -86,35 +88,40 @@ Markdown and virtual terminal multiplexers.
 My focus is on preserving data sovereignty, privacy, and enabling local-first computing,
 while enhancing developer productivity, knowledge capture & sharing, and workflow
 management.
+
 <!-- END: SNIPPET narrative_arc -->
 
 ### Architecture, Platform & Ecosystem
 
 <!-- BEGIN: SNIPPET ecosystem_bullets -->
-- **[`r3bl_tui`](https://crates.io/crates/r3bl_tui) (Async TUI Engine & VTE Primitives) <span class="pill pill-open-source">Open Source</span>:**
-  Strictly type-safe async TUI engine with custom CSS/Flexbox layout & rendering engines,
-  Elm-style state, React/JSX-style declarative macros, headless virtual terminal emulation
-  (VTE), low-latency PTY/TTY runtime, and full-featured Markdown editor component.
-- **[`r3bl-cmdr`](https://crates.io/crates/r3bl-cmdr) (Interactive CLI & TUI Apps) <span class="pill pill-open-source">Open Source</span>:**
-  Modal terminal Markdown editor (`edi`) and interactive Git branch & staging workflows
-  (`giti`).
-- **[`r3bl-rust-analyzer-mcp-server`](https://crates.io/crates/r3bl-rust-analyzer-mcp-server) (AI & MCP Servers) <span class="pill pill-open-source">Open Source</span>:**
-  High-performance Model Context Protocol (MCP) servers bridging AI coding agents
-  directly with local language servers and toolchains.
+
+- **[`r3bl_tui`](https://crates.io/crates/r3bl_tui) (Async TUI Engine & VTE Primitives)
+  <span class="pill pill-open-source">Open Source</span>:** Strictly type-safe async TUI
+  engine with custom CSS/Flexbox layout & rendering engines, Elm-style state,
+  React/JSX-style declarative macros, headless virtual terminal emulation (VTE),
+  low-latency PTY/TTY runtime, and full-featured Markdown editor component.
+- **[`r3bl-cmdr`](https://crates.io/crates/r3bl-cmdr) (Interactive CLI & TUI Apps)
+  <span class="pill pill-open-source">Open Source</span>:** Modal terminal Markdown editor
+  (`edi`) and interactive Git branch & staging workflows (`giti`).
+- **[`r3bl-rust-analyzer-mcp-server`](https://crates.io/crates/r3bl-rust-analyzer-mcp-server)
+  (Language Server & Protocol Tooling) <span class="pill pill-open-source">Open
+  Source</span>:** High-performance Model Context Protocol (MCP) server bridging local
+  `rust-analyzer` instances and developer toolchains.
 - **IDE & Browser Extensions <span class="pill pill-open-source">Open Source</span>:**
   Suite of [VS Code](https://marketplace.visualstudio.com/publishers/R3BL) and
   [Open VSX](https://open-vsx.org/namespace/R3BL) extensions for Rust development,
   alongside the R3BL Shortlink browser extension
   ([Chrome](https://chrome.google.com/webstore/detail/r3bl-shortlink/ffhfkgcfbjoadmhdmdcmigopbfkddial)
   and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/r3bl-shortlink/)).
-- **Upcoming Local-First Product Suite ([`r3bl.com`](https://r3bl.com)) <span class="pill pill-closed-source">Closed Source</span>:**
-  Terminal apps over SSH — collaborative Markdown editing and virtual terminal
-  multiplexers.
-<!-- END: SNIPPET ecosystem_bullets -->
+- **Upcoming Local-First Product Suite ([`r3bl.com`](https://r3bl.com))
+<span class="pill pill-closed-source">Closed Source</span>:** Terminal apps over SSH:
+collaborative Markdown editing and virtual terminal multiplexers.
+  <!-- END: SNIPPET ecosystem_bullets -->
 
 ## What I Bring (30-Year Career)
 
-A track record spanning deep systems engineering, foundational infrastructure, and executive leadership:
+A track record spanning deep systems engineering, foundational infrastructure, and
+executive leadership:
 
 - **Founder, Principal Systems Engineer & Maintainer, R3BL (5+ years):** Architecting and
   building high-performance, strictly type-safe async systems, terminal platforms, and
@@ -158,16 +165,16 @@ A track record spanning deep systems engineering, foundational infrastructure, a
   Systems, SeeBeyond, Infravio, Noblestar, Nanocom, and BeanFactory (authoring the book
   [Java and XML](https://www.amazon.com/dp/188477783X)).
 - **Full-Stack Systems Breadth:** Desktop, web, mobile, IDEs, and cloud infrastructure:
-  Rust, Kotlin, Java, Android, TypeScript, React, React Native, Node.js, Python,
-  Firebase, SQL/NoSQL, TDD, CLI & GUI toolkits.
+  Rust, Kotlin, Java, Android, TypeScript, React, React Native, Node.js, Python, Firebase,
+  SQL/NoSQL, TDD, CLI & GUI toolkits.
 
 ## Teaching, Speaking & Community
 
 I've led the creation of developer narratives, tutorials, and educational programs at
 scale across the industry and at Google:
 
-- **developerlife.com (est. 1998):** 28 years of authoring in-depth
-  engineering tutorials and systems architecture patterns across
+- **developerlife.com (est. 1998):** 28 years of authoring in-depth engineering tutorials
+  and systems architecture patterns across
   [Rust](https://developerlife.com/category/Rust/),
   [AI & LLMs](https://developerlife.com/category/AI-LLM/) (coding agents and MCP servers),
   async systems, Tokio, [TUI](https://developerlife.com/category/TUI/) and
@@ -179,8 +186,8 @@ scale across the industry and at Google:
   [React](https://developerlife.com/category/React/).
 - **YouTube Live Coding
   ([youtube.com/@developerlifecom](https://www.youtube.com/@developerlifecom)):** Advanced
-  Rust systems programming: async, Tokio, design patterns (typestate, newtype),
-  concurrent and parallel programming, zero-copy parsing, and procedural macros.
+  Rust systems programming: async, Tokio, design patterns (typestate, newtype), concurrent
+  and parallel programming, zero-copy parsing, and procedural macros.
 - **Google Android UX Design Show & Udacity Course (400k+ combined reach):** Created and
   hosted the
   [UX Design for Developers YouTube show](https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-riD21lnOjVYBqSkNII3_k)

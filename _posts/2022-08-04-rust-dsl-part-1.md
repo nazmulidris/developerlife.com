@@ -2,7 +2,7 @@
 title: "Create a simple DSL for CSS like syntax for TUIs"
 author: Nazmul Idris
 date: 2022-08-04 15:00:00+00:00
-excerpt: |
+excerpt: >-
   Procedural macros are a way for you to extend the Rust compiler and provide plugins
   that you can use to extend the language. They allow to create your own DSL (domain
   specific language). This article goes into the details of creating a simple DSL to

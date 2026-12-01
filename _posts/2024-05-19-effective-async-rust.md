@@ -3,7 +3,7 @@ title:
   "Build with Naz : Rust async, non-blocking, concurrent, parallel, event loops, graceful shutdown"
 author: Nazmul Idris
 date: 2024-05-19 15:00:00+00:00
-excerpt: |
+excerpt: >-
     In this article, video, and repo learn effective async Rust using real world patterns that
     show up consistently when creating non blocking, async, event loops, using channels. Delve
     into implementing the Future trait and async executor manually. Also explore graceful

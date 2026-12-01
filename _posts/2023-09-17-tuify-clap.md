@@ -2,7 +2,7 @@
 title: "tuify your clap CLI apps and make them more interactive"
 author: Nazmul Idris
 date: 2023-09-17 15:00:00+00:00
-excerpt: |
+excerpt: >-
   A guide on how to add minimal interactivity to your clap CLI apps using tuify.
   It doesn't have to be an all or nothing approach w/ going full TUI or CLI.
 layout: post

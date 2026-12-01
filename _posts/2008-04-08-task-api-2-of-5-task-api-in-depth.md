@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-04-08 17:28:39+00:00
-excerpt: |
+excerpt: >-
   More details on the Task API introduced in the first Task API tutorial. SampleApp
   from the first tutorial is dissected under a microscope along with the API itself.
   Also contains information on which external libraries are optional and which are

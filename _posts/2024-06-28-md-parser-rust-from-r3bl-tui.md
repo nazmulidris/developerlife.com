@@ -2,7 +2,7 @@
 title: "Build with Naz : Markdown parser in Rust and nom from r3bl_tui"
 author: Nazmul Idris
 date: 2024-06-28 15:00:00+00:00
-excerpt: |
+excerpt: >-
     This tutorial and video are a deep dive in a real Markdown parser written using nom in Rust.
     This MD Parser is part of the r3bl_tui crate, which is part of the r3bl-open-core
     repo. It goes over the architecture of thinking about building complex parsers

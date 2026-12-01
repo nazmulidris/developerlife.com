@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2008-07-16 21:51:14+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to instantiate or inflate a View from XML;
-  this is  useful for components that don't provide a Java API to tweak with certain
+  this is useful for components that don't provide a Java API to tweak with certain
   style attributes. The Button class is used as an example; you can only get certain
   styles to show up via XML that aren't available via the Java API.
 layout: post

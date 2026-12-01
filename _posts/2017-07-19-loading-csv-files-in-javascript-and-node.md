@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-07-19 23:36:19+00:00
-excerpt: |
+excerpt: >-
   Tutorial and code on GitHub that demonstrates the use of ya-csv and inquirer
   to load CSV files from node.js and convert them into JSON files, to generate sample
   data for other apps.

@@ -2,7 +2,7 @@
 title: "Write a simple netcat client and server in Rust"
 author: Nazmul Idris
 date: 2024-01-13 15:00:00+00:00
-excerpt: |
+excerpt: >-
   A guide on how to a simple Rust netcat client and server
 layout: post
 categories:

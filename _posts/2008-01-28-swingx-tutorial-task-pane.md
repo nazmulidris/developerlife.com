@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-01-28 18:48:20+00:00
-excerpt: |
+excerpt: >-
   This tutorial will walk you through the steps required to use JXTaskPane
   and JXTaskPaneContainer in SwingX. You will learn how to change the default color
   schemes of these components, and add components and actions to task panes.

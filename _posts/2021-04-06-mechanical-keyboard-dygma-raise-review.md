@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-04-06 14:00:00+00:00
-excerpt: |
+excerpt: >-
   Review of the Dygma Raise keyboard and Bazecor software from a programmer's perspective
 layout: post
 title: "Mechanical keyboard review - Dygma Raise"

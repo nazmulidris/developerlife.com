@@ -3,7 +3,7 @@ title:
   "Build with Naz : Diesel ORM, SQLite, and Rust"
 author: Nazmul Idris
 date: 2024-11-28
-excerpt: |
+excerpt: >-
   SQLite is a great in-process database that supports concurrent processes.
   We will use Rust and Diesel ORM to create and run migrations, generate schemas
   and create more than one migration. We will also use Rust to perform CRUD

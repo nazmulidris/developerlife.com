@@ -2,7 +2,7 @@
 title: "Build with Naz : Capturing Real-Time Build Progress from Cargo Using PTY and OSC Sequences"
 author: Nazmul Idris
 date: 2025-08-10
-excerpt: |
+excerpt: >-
   When building Rust projects, Cargo emits hidden OSC (Operating System Command) terminal
   control sequences that communicate build progress to compatible terminals like WezTerm.
   However, capturing these sequences programmatically is surprisingly tricky - standard

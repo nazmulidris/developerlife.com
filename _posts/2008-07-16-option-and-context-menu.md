@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-07-16 22:13:08+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to create options menu (hooks into the MENU
   button) and context menu (press and hold a component).
 layout: post

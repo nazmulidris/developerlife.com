@@ -2,7 +2,7 @@
 title: "Build with Naz : Rust error handling with miette"
 author: Nazmul Idris
 date: 2024-06-10 15:00:00+00:00
-excerpt: |
+excerpt: >-
   miette is an excellent crate that can make error handling in Rust powerful, flexible,
   and easy to use. It provides a way to create custom error types, add context to errors,
   and display errors in a user-friendly way. In this article, video, and repo, we'll

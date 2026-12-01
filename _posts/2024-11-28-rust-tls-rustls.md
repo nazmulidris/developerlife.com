@@ -3,7 +3,7 @@ title:
   "Build with Naz : TLS (Transport Layer Security) in Rust with tokio, rustls, CFSSL"
 author: Nazmul Idris
 date: 2024-11-28
-excerpt: |
+excerpt: >-
   TLS is the backbone of web security. We will explore using TLS with Rust, and CFSSL to
   create a certificate authority to issue self signed certificates & keys. We will also
   create a server and client that communicate securely over the network using tokio and

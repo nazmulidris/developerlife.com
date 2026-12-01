@@ -3,7 +3,7 @@ title: "Build with Naz : Comprehensive guide to nom parsing"
 author: Nazmul Idris
 date: 2023-02-20 15:00:00+00:00
 update: 2024-06-19 15:00:00+00:00
-excerpt: |
+excerpt: >-
     This tutorial and video are a comprehensive guide to parsing with nom. We cover the basics
     of parsing and how to use nom to parse a string into a data structure. And more complex
     topics like human readable error reporting, and building up complex parsers. We will

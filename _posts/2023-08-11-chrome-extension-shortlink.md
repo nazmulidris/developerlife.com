@@ -2,7 +2,7 @@
 title: "Build a Chrome Extension using Manifest V3"
 author: Nazmul Idris
 date: 2023-08-11 15:00:00+00:00
-excerpt: |
+excerpt: >-
   A guide on how to build a Chrome Extension using Manifest V3
   that replaces the use of bookmarks (in a way) allowing you to
   create your own names for a URL or a set of URLs.

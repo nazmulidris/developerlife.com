@@ -2,7 +2,7 @@
 title: "Write code using async/await in Rust"
 author: Nazmul Idris
 date: 2022-03-12 13:00:00+00:00
-excerpt: |
+excerpt: >-
   This article illustrates how to write concurrent and parallel code in Rust using Tokio. The
   pedagogical example we will use is building an asynchronous implementation of a middleware runner
   that you might find in a Redux store.

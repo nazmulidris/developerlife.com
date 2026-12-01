@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-08-22 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial serves as a deeper dive into Vue, along with Vuetify (a Material
   Design library for Vue), Webpack, Electron, and vue-cli
 layout: post

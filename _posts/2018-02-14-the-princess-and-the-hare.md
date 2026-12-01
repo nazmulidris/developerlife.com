@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-02-14 18:41:26+00:00
-excerpt: |
+excerpt: >-
   A short story about choosing to win
 layout: post
 hero-image: assets/princess-and-hare-hero.png

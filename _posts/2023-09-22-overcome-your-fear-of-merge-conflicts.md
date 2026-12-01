@@ -2,7 +2,7 @@
 title: "How to overcome your fear of git merge conflicts"
 author: Nazmul Idris
 date: 2023-09-22
-excerpt: |
+excerpt: >-
   A visual guide on how to understand git merge conflict messages
   and resolve them with confidence.
 layout: post

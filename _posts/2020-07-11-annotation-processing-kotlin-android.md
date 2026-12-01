@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2020-07-11 5:00:00+00:00
-excerpt: |
+excerpt: >-
   Introduction to Kotlin Annotation Processing on Android and how to create a static index of generated classes and
   interfaces (without using reflection or classgraphs)
 layout: post

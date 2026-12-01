@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an introduction to Dagger 2 with a simple example of using it in Java
 layout: post
 title: "Introduction to Dagger 2"

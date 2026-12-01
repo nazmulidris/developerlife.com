@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2019-05-11 17:59:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial showcases the differences between using Java and Kotlin in
   Android development
 layout: post

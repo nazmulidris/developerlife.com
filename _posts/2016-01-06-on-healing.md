@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2016-01-06 18:41:26+00:00
-excerpt: |
+excerpt: >-
   Letting go of suffering
 layout: post
 hero-image: assets/on-healing-hero.png

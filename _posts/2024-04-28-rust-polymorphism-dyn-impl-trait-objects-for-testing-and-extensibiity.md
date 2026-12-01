@@ -3,7 +3,7 @@ title:
   "Build with Naz : Rust Polymorphism, dyn, impl, using existing traits, trait objects for testing and extensibility"
 author: Nazmul Idris
 date: 2024-04-28 15:00:00+00:00
-excerpt: |
+excerpt: >-
   Learn how to implement effective Rust polymorphism, using `dyn`, `impl`, existing traits, and trait objects for
   testing and extensibility, in real world projects.
 layout: post

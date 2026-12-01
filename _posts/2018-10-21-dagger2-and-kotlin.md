@@ -1,8 +1,8 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
-  This tutorial is an advanced exploration of Dagger 2 using Subcomponents and custom scopes. 
+excerpt: >-
+  This tutorial is an advanced exploration of Dagger 2 using Subcomponents and custom scopes.
   Android and Kotlin are used to demonstrate the use of these advanced Dagger 2 capabilities.
 layout: post
 title: "Advanced Dagger 2 w/ Android and Kotlin"

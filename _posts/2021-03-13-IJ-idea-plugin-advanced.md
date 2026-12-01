@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-03-13 14:00:00+00:00
-excerpt: |
+excerpt: >-
   Advanced guide to creating JetBrains Platform plugins: VFS, PSI, Kotlin UI DSL, Dialog, Tool window, List,
   Swing UI and layout managers, ConsoleView, LineMarker. This is a companion of the Introduction to creating IntelliJ
   IDEA plugins tutorial.

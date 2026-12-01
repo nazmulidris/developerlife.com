@@ -1,11 +1,11 @@
 ---
 author: Nazmul Idris
 date: 2008-07-15 01:07:57+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to create a sub-Activity from a calling-Activity,
   and process the results produced by the sub-Activity, if you want to do so. Also,
   the various ways of launching a sub-Activity are covered, along with the Android
-  Activity history stack. A subclass of Activity is also provided that makes 
+  Activity history stack. A subclass of Activity is also provided that makes
   it trivial to launch sub-Activities and respond to results from them.
 layout: post
 title: "Android Activity and sub-Activity Tutorial"

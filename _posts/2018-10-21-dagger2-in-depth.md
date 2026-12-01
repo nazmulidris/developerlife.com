@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is and in-depth exploration of Dagger 2 using Java and Android
 layout: post
 title: "In-depth exploration of Dagger 2"

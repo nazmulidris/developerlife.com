@@ -1,7 +1,7 @@
 ---
 author: Nadia Idris
 date: 2017-11-15 05:19:43+00:00
-excerpt: |
+excerpt: >-
   This is a second article on 2 part series. In this article you will learn
   how to build a simple example responsive navigation design using Flexbox and media
   queries. 📦

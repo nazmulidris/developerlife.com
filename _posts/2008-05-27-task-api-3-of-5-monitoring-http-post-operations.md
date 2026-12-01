@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-05-27 19:18:08+00:00
-excerpt: |
+excerpt: >-
   Using Task API to perform HTTP POST operation in the background, while monitoring
   the request and response I/O operation data streams
 layout: post

@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2009-03-06 19:47:02+00:00
-excerpt: |
+excerpt: >-
   I've been working with various object encoding schemes to get information
   transferred over the network between services and mobile apps running on Android
   and BlackBerry. On Android, I figured I would try using Java object serialization,

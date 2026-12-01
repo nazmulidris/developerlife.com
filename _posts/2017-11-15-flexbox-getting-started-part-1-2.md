@@ -2,7 +2,7 @@
 author: Nadia Idris
 date: 2017-11-15 12:00:00-08:00
 layout: post
-excerpt: |
+excerpt: >-
   The goal of this series of articles is to help you to learn Flexbox in a
   fun interactive way and then help you to build simple real life examples
   using Flexbox 📦

@@ -1,8 +1,8 @@
 ---
 author: Nazmul Idris
 date: 2020-07-15 5:00:00+00:00
-excerpt: |
-  This tutorial covers the potential pitfalls of using non-capturing lambdas and using use anonymous classes to 
+excerpt: >-
+  This tutorial covers the potential pitfalls of using non-capturing lambdas and using use anonymous classes to
   implement SAM / functional interfaces instead
 layout: post
 title: "Potential problems of using non-capturing lambdas"

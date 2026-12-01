@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2019-03-30 11:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial shows how one might schedule ordered tasks that need to be
-  executed when a particular state is reached. However, these states 
+  executed when a particular state is reached. However, these states
   might be reached in any order.
 layout: post
 title: "Algorithms in Kotlin, Schedule ordered tasks"

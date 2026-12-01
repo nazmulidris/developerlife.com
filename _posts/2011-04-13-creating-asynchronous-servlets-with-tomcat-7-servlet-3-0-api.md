@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2011-04-13 23:24:00+00:00
-excerpt: |
+excerpt: >-
   Overall, the API is pretty straightforward to use, assuming that you are
   familiar with asynchronous processing in the first place. However, if you are not
   familiar with asynchronous processing, then this business of callbacks can be quite

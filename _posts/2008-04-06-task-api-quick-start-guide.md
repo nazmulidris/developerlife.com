@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-04-06 00:00:00-00:00
-excerpt: |
+excerpt: >-
   Introducing the Task API. Easy to use background task API for Swing. Android
   and JavaME implementation coming soon. Easily create tasks and monitor their progress
   and cancel them at any time. Easily manage multiple tasks. Create network aware

@@ -3,7 +3,7 @@ title:
   "Build with Naz : Rust, Memory performance & latency - locality, access, allocate, cache lines"
 author: Nazmul Idris
 date: 2025-05-19
-excerpt: |
+excerpt: >-
   Moore’s Law, the observation that the number of transistors on a chip doubles
   roughly every 2 years, ended around 2015–2020. This means CPU bound code that
   runs slowly will run slowly on future CPUs. The traditional approach of Big-O

@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-08-15 5:00:00+00:00
-excerpt: |
+excerpt: >-
   Vue is a competitor to React. This tutorial serves as a brief introduction
   to Vue, and getting started with it without using Webpack or Babel.
 layout: post

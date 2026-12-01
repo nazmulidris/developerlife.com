@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an exploration of Kotlin sealed classes and how they can be used to represent
   state elegantly and robustly
 layout: post

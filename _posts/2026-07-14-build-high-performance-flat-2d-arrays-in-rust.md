@@ -2,7 +2,7 @@
 title: "Build with Naz : High-Performance Flat 2D Arrays in Rust (SIMD, L1 Cache)"
 author: Nazmul Idris
 date: 2026-07-14
-excerpt: |
+excerpt: >-
     Explore how to build high-performance 2D data structures in Rust. Learn about the
     differences between a simple Vec of Vecs approach and a flat 1D array leveraging
     contiguous memory, CPU L1 Cache, and SIMD optimization to prevent CPU pipeline stalls.

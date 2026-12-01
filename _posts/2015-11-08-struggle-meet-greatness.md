@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2015-11-08 18:41:26+00:00
-excerpt: |
+excerpt: >-
   You are what you fight for
 layout: post
 hero-image: assets/struggle-meet-greatness.gif

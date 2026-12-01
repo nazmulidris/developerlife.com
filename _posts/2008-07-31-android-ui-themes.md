@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-07-31 19:08:09+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to use Android's theme-ing capabilities.
   You can set background color, image, etc. on widgets, dialogs, and activities.
 layout: post

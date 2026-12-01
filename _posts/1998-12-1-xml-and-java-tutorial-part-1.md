@@ -1,11 +1,11 @@
 ---
 author: Nazmul Idris
 date: 1998-12-01 16:20:56+00:00
-excerpt: |
-  In this tutorial, we will create an XML document, the contents of which can be accessed using a 
-  JFC/Swing application and from a web browser (via a Servlet). The XML document is a very 
-  simplistic representation of an address book which stores the name, email and company name of  
-  people. The XML document is written manually, and its structure is known by the Swing application 
+excerpt: >-
+  In this tutorial, we will create an XML document, the contents of which can be accessed using a
+  JFC/Swing application and from a web browser (via a Servlet). The XML document is a very
+  simplistic representation of an address book which stores the name, email and company name of
+  people. The XML document is written manually, and its structure is known by the Swing application
   and the Servlet.
 layout: post
 title: "XML and Java Tutorial, Part 1"

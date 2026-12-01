@@ -1,7 +1,7 @@
 ---
 author: Nadia Idris
 date: 2018-07-21 18:41:26+00:00
-excerpt: |
+excerpt: >-
   In this article, I am going to do a deep dive into Android screen density and
   provide some guidance on how to design for such a huge diversity of screen densities.
   Having a firm grasp of this is critical in being able to create wireframes and designs

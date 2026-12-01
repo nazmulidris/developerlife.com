@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-03-31 23:18:57+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to get started quickly with React Native
   for mobile app development on Android and iOS. It focuses on Flexbox layouts, Navigation,
   and cross platform considerations. The code for this tutorials is in GitHub.

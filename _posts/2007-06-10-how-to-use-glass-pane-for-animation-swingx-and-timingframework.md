@@ -1,13 +1,13 @@
 ---
 author: Nazmul Idris
 date: 2007-06-10 20:02:26+00:00
-excerpt: |
+excerpt: >-
   I needed to perform animations in the desktop app framework that I'm building
-  for ScreamingToaster. I needed to build animations that move various 
-  components around on the screen, and other animations that pop up components 
-  on top of existing components, etc. After creating a few of these effects, 
-  I realized that I was doing the same thing over and over again, which is why 
-  I decided to write this tutorial to encapsulate this pattern, in the hopes 
+  for ScreamingToaster. I needed to build animations that move various
+  components around on the screen, and other animations that pop up components
+  on top of existing components, etc. After creating a few of these effects,
+  I realized that I was doing the same thing over and over again, which is why
+  I decided to write this tutorial to encapsulate this pattern, in the hopes
   that I will help others doing the same thing.
 layout: post
 title: "How to use glass pane for animation (SwingX and Timingframework)"

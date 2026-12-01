@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2008-08-05 20:41:26+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an introduction to the built in animation frameworks that
   are part of the Android UI library. Without writing any animation/drawing code,
   you can do 2 types of animations - layout transitions that affect ViewGroups, and

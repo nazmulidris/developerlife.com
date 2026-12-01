@@ -1,11 +1,11 @@
 ---
 author: Nazmul Idris
 date: 2008-08-04 15:26:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial shows you how to use the LinearLayout container (using Java
   code, not XML markup), which is the simplest layout mechanism available on Android.
   If you're familiar with Swing's BoxLayout then you will have a good idea of what
-  this container has to offer. Linear layouts are really simple... you can add 
+  this container has to offer. Linear layouts are really simple... you can add
   components horizontally or vertically to a ‘bag’ or ‘box’.
 layout: post
 title: "Android LinearLayout Tutorial"

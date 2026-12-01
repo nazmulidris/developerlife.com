@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-11-05 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This article is an advanced guide to using Ink v3.2.0 (with TypeScript and React) to create CLI apps.
   IDEA Ultimate / Webstorm project files are provided.
 layout: post

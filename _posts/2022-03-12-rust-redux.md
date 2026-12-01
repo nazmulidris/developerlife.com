@@ -2,7 +2,7 @@
 title: "Write a Redux library in Rust"
 author: Nazmul Idris
 date: 2022-03-12 15:00:00+00:00
-excerpt: |
+excerpt: >-
   This article illustrates how we can build a Redux library in Rust. This library is thread safe and
   asynchronous (using Tokio). The middleware and subscribers will be run in parallel. But the reducer
   functions will be run in sequence.

@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-01-19 17:43:35+00:00
-excerpt: |
+excerpt: >-
   Short manual on how to program using fish shell's scripting language using lots of useful examples ranging from simple
   to complex
 layout: post

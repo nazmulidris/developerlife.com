@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-01-27 10:05:05+00:00
-excerpt: |
+excerpt: >-
   Redux and React are things that are normally associated with web development.
   Redux is a beautiful design pattern that can help with any application, even native
   ones! I used Firebase in order to do cross platform data synchronization across

@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2019-07-06 17:59:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial showcases a starter project for people who want to use TypeScript
-  w/ a stater project already setup to deploy to browsers using Webpack 4, and 
+  w/ a stater project already setup to deploy to browsers using Webpack 4, and
   w/ testing infrastructure configured (via Jasmine and Karma)
 layout: post
 title: "TypeScript starter project w/ Webpack 4, Karma, Jasmine"

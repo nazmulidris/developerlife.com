@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2019-12-2 17:59:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an early exploration into Java Project Loom (preview technology)
 layout: post
 title: "Experimenting w/ Fibers in Project Loom preview"

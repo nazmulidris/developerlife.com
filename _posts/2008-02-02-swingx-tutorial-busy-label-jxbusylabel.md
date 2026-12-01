@@ -1,10 +1,10 @@
 ---
 author: Nazmul Idris
 date: 2008-02-02 20:54:15+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to use SwingX's JXBusyLabel component to
-  display an indeterminate progress indicator. It will also show you 
-  advanced configuration options that allow you to create different and 
+  display an indeterminate progress indicator. It will also show you
+  advanced configuration options that allow you to create different and
   interesting indeterminate progress indicators using the BusyPainter.
 layout: post
 title: "SwingX Tutorial - Busy Label (JXBusyLabel)"

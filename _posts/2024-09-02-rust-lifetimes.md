@@ -3,7 +3,7 @@ title:
   "Build with Naz : Rust lifetimes"
 author: Nazmul Idris
 date: 2024-09-02
-excerpt: |
+excerpt: >-
   Rust lifetimes are key part of the type system which allows the Rust
   compiler to make its memory safety guarantees. We will explore
   subtyping, variance, references, memory aliasing, splitting borrows,

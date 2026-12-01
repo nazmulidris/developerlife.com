@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2007-11-09 18:29:38+00:00
-excerpt: |
+excerpt: >-
   This tutorial outlines some of the interesting behaviors exhibited by SwingWorker
   when running background tasks are canceled in flight
 layout: post

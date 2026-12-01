@@ -1,13 +1,13 @@
 ---
 author: Nazmul Idris
 date: 2008-08-04 19:55:55+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to use ListView to display selectable lists
   of non trivial data, using complex cell renderers. The ListView is a selectable
-  list. You can attach a variety of data models to it and load different 
-  display layouts (cell renderers). You can create your own model and cell renderer. 
-  This model-view combo is called an Adapter. In this tutorial, I will 
-  show you how to extend create your own Adapter from scratch, and create 
+  list. You can attach a variety of data models to it and load different
+  display layouts (cell renderers). You can create your own model and cell renderer.
+  This model-view combo is called an Adapter. In this tutorial, I will
+  show you how to extend create your own Adapter from scratch, and create
   your own cell renderers from scratch as well.
 layout: post
 title: "Android ListView and custom adapter Tutorial"

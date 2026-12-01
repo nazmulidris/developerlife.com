@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2021-07-02 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This handbook will use TypeScript to take you thru using Node.js. IDEA Ultimate / Webstorm project
-  files are provided. This handbook is written as a reference. You can easily jump to the section 
+  files are provided. This handbook is written as a reference. You can easily jump to the section
   that is relevant to you or read them in any order that you like.
 layout: post
 title: "Node.js (v16.3.0) Handbook using TypeScript (v4.3.4)"

@@ -1,10 +1,10 @@
 ---
 author: Nazmul Idris
 date: 2000-09-20 18:32:56+00:00
-excerpt: |
+excerpt: >-
   This tutorial is devoted to showing you advanced techniques of using threads to
   perform event driven tasks, without using polling, and usually with the use of
-  queues. Along with techniques of managing life cycles of server objects (that are 
+  queues. Along with techniques of managing life cycles of server objects (that are
   multithreaded) and runtime activation and deactivation of these objects.
 layout: post
 title: "Advanced Threads"

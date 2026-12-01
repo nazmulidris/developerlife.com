@@ -1,7 +1,7 @@
 ---
 author: Nadia Idris
 date: 2019-08-25 05:19:43+00:00
-excerpt: |
+excerpt: >-
   This article is a pragmatic guide for developers and designers who want to learn how to build responsive web
   applications
 layout: post

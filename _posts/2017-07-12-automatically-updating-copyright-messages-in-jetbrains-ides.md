@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-07-12 18:08:13+00:00
-excerpt: |
+excerpt: >-
   Pro Tip on automatically updating copyright strings in your JetBrains based IDEs (including Android Studio)
 layout: post
 title: "Automatically updating copyright messages in JetBrains IDEs"

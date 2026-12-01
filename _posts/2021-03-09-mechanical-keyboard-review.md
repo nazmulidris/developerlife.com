@@ -1,8 +1,8 @@
 ---
 author: Nazmul Idris
 date: 2021-03-09 14:00:00+00:00
-excerpt: |
-  Review of the Ultimate Hacking Keyboard v1, Drop Alt Captain, and Mistel BAROCCO MD770 keyboards from a 
+excerpt: >-
+  Review of the Ultimate Hacking Keyboard v1, Drop Alt Captain, and Mistel BAROCCO MD770 keyboards from a
   programmer's perspective
 layout: post
 title: "Mechanical keyboard review - UHK v1, Mistel BAROCCO MD770, Drop Alt Captain"

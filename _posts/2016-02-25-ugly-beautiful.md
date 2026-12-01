@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2016-02-25 18:41:26+00:00
-excerpt: |
+excerpt: >-
   When you know something will end, what do you do?
 layout: post
 hero-image: assets/ugly-beautiful-hero.png

@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-08-16 15:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is part of a collection of tutorials on basic data
   structures and algorithms that are created using Kotlin.
   This project is useful if you are trying to get more fluency

@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2010-10-12 00:00:00-08:00
-excerpt: |
+excerpt: >-
   Android applications run in a native Linux process, in the underlying Linux
   OS. This process houses activities (screens), widgets, and services (non visual
   long running application parts). When working with Android apps, it is important

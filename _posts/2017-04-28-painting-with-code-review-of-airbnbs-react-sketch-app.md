@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-04-28 23:47:59+00:00
-excerpt: |
+excerpt: >-
   Design engineering is becoming a thing. Airbnb has created something amazing
   - react-sketchapp. This library can generate Sketch artifacts using Javascript and
   React as a starting point. This article will show you what it is, who this is for,

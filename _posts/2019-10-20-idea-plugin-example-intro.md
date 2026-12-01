@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2020-11-21 05:19:43+00:00
-excerpt: |
+excerpt: >-
   Introduction to creating plugins using JetBrains Plugin SDK covering these topics: PicoContainer,
   Services, plugin.xml, actions, extension points, extensions, testing, and the intellij-plugin-verifier.
   This is a companion of the Advanced guide to creating IntelliJ IDEA plugins.

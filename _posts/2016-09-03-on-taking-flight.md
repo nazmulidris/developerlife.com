@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2016-09-03 18:41:26+00:00
-excerpt: |
+excerpt: >-
   A short story about making choices
 layout: post
 hero-image: assets/on-taking-flight-hero.png

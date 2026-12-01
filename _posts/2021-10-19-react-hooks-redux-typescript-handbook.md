@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-10-19 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This handbook will take you thru using function components in React and Redux (using TypeScript)
   and writing tests for them (using react-testing-library). IDEA Ultimate / Webstorm project files
   are provided. This handbook is written as a reference. You can easily jump to the section that

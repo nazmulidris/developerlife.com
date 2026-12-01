@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-12-02 15:51:14-08:00
-excerpt: |
+excerpt: >-
   As of Android API level 27, there are too many ways to load custom fonts
   in Android apps. This article will show you how to use downloadable fonts (from
   Google Fonts) using the latest support library. 🖋

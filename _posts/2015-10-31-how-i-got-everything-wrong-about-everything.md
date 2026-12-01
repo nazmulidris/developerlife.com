@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2015-10-31 18:41:26+00:00
-excerpt: |
+excerpt: >-
   How I got everything wrong about everything, then learned to see the silver linings everyday
 layout: post
 hero-image: assets/how-i-got-everything-wrong-about-everything-hero.png

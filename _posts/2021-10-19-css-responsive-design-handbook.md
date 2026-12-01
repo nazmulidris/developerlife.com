@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-10-19 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This handbook is a reference guide on how to understand and use CSS to build web applications that
   incorporate responsive design using Grid, Flexbox, and media queries. IDEA Ultimate / Webstorm
   project files are provided. This handbook is written as a reference. You can easily jump to the

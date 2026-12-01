@@ -2,7 +2,7 @@
 title: "Build a grep CLI app in Rust"
 author: Nazmul Idris
 date: 2022-03-02 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This article illustrates how we can build a CLI app in Rust that is a very basic implementation of
   grep. This app will have 2 modes of operation: piping lines in from `stdin` and searching them, and
   reading a file and searching thru it. The output of the program will be lines that match the search

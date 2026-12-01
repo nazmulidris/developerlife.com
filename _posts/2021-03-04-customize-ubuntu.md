@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-03-04 14:00:00+00:00
-excerpt: |
+excerpt: >-
   Learn how to customize your Ubuntu UI with fontconfig, Nerd Fonts, adding gestures, customizing Terminal, and using
   Gnome extensions for Theming and Window tiling. And IDEA theming.
 layout: post

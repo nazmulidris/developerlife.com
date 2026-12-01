@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2021-03-09 14:00:00+00:00
-excerpt: |
+excerpt: >-
   Linux laptop and desktop for software engineers hardware review - Dell Precision 3440 2020, Dell XPS 13 Developer
   Edition 2021, ThinkPad P15, ThinkPad X1 Carbon Gen 8
 layout: post

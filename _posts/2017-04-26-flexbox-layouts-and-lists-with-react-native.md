@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-04-26 22:12:41+00:00
-excerpt: |
+excerpt: >-
   This tutorial is a deep dive of Flexbox layout and FlatList. It will show
   you how to take a wireframe and compose React Native components out of it. The code
   for this tutorial is on GitHub.

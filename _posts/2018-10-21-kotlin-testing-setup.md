@@ -1,8 +1,8 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
-  This tutorial is an exploration of doing test driven development using Kotlin. This tutorial 
+excerpt: >-
+  This tutorial is an exploration of doing test driven development using Kotlin. This tutorial
   focuses on JUnit, MockK, AssertJ, and Roboelectric for Android.
 layout: post
 title: "Kotlin and Test Driven Development"

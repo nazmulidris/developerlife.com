@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2015-11-03 18:41:26+00:00
-excerpt: |
+excerpt: >-
   What it means to "just be"
 layout: post
 hero-image: assets/show-up-in-the-right-light.png

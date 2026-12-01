@@ -2,7 +2,7 @@
 title: "Build with Naz : Rust async in practice tokio::select!, actor pattern & cancel safety"
 author: Nazmul Idris
 date: 2024-07-10 15:00:00+00:00
-excerpt: |
+excerpt: >-
     This tutorial, video, and repo are a deep dive into the concept of cancellation safety in
     async code using Tokio and Rust. It affects the `tokio::select!` macro, and what happens
     to the racing `Future`s that don't win. The examples provided here, along with the video,

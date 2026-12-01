@@ -2,7 +2,7 @@
 title: "Rust Reborrowing, Aliasing, and Mutable References"
 author: Nazmul Idris
 date: 2026-09-25 09:00:00+00:00
-excerpt: |
+excerpt: >-
     Why can a method that takes `&mut self` call another method that takes `&mut self`? If
     mutable references can't be copied, how is this possible? This article explores Rust's
     core invariant Aliasing XOR Mutability, and dives into reborrowing, Non-Lexical

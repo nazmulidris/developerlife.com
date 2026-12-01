@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2020-04-05 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an introduction to Kotlin internal DSLs using examples
 layout: post
 title: "Kotlin DSL Introduction"

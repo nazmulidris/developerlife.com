@@ -2,7 +2,7 @@
 title: "Build with Naz : Explore Linux TTY, process, signals w/ Rust"
 author: Nazmul Idris
 date: 2024-08-20 15:00:00+00:00
-excerpt: |
+excerpt: >-
     This article, along with related videos and the repository, explores Linux TTY, shells,
     processes, sessions, jobs, PTYs, signals, and more using Rust. It explains /dev/tty and
     describes how terminal libraries like crossterm and termion build on top of stdio

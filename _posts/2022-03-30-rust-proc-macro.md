@@ -2,7 +2,7 @@
 title: "Guide to Rust procedural macros"
 author: Nazmul Idris
 date: 2022-03-30 15:00:00+00:00
-excerpt: |
+excerpt: >-
   Procedural macros are a way for you to extend the Rust compiler and provide plugins
   that you can use to extend the language. They allow you to reduce the need to write
   manual boilerplate code, and even allow you to create your own DSL (domain specific

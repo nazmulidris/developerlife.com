@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-12-07 18:41:26+00:00
-excerpt: |
+excerpt: >-
   The difficulties of dealing with things like configuration changes when
   rotating a screen, and sharing app state data between fragments and activities
   are a thing of the past. Architecture Components puts the magic back into Android

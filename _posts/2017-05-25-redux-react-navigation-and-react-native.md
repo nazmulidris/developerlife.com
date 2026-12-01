@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-05-25 22:26:34+00:00
-excerpt: |
+excerpt: >-
   This tutorial is a deep dive in the use of Redux in React Native projects.
   It will show you how to architect apps that rely on external web services,
   and Firebase. The code for this tutorial is on GitHub.

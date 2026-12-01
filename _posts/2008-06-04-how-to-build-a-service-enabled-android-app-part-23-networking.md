@@ -1,11 +1,11 @@
 ---
 author: Nazmul Idris
 date: 2008-06-04 00:00:00-08:00
-excerpt: |
+excerpt: >-
   I've written 3 tutorials to show you how to create a service enabled Android
   application that performs all of it's network I/O in a background thread (not the
   UI thread). These tutorials are split into three parts. This one shows you how to
-  use Apache HTTP Client to connect to services over HTTP or HTTPS and 
+  use Apache HTTP Client to connect to services over HTTP or HTTPS and
   exchange serialized Java objects with services.
 layout: post
 title: "Android - How to build a service-enabled Android App - Part 2/3 Networking"

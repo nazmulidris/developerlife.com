@@ -2,7 +2,7 @@
 title: "Write a simple TCP chat server in Rust"
 author: Nazmul Idris
 date: 2024-01-13 15:00:00+00:00
-excerpt: |
+excerpt: >-
   A guide on how to create write a simple TCP chat server in Rust
   using Tokio
 layout: post

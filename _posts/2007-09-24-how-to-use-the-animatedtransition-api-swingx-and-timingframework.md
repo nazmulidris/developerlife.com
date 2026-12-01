@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2007-09-24 19:31:10+00:00
-excerpt: |
+excerpt: >-
   I needed to perform animations in the app that I'm building for ScreamingToaster
-  desktop app framework using Java and Swing. I needed to build animations that show 
+  desktop app framework using Java and Swing. I needed to build animations that show
   a transition from one screen to another.
   This is slightly different than creating custom, or modified components which perform
   a function and have a set of graphical effects. I needed animations that would transition

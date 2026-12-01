@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2018-10-21 5:00:00+00:00
-excerpt: |
+excerpt: >-
   This tutorial is an exploration of extension functions and higher order functions in Kotlin by
   example
 layout: post

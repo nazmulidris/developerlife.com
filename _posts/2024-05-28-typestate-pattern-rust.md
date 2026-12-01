@@ -3,7 +3,7 @@ title:
   "Build with Naz : Rust typestate pattern"
 author: Nazmul Idris
 date: 2024-05-28 15:00:00+00:00
-excerpt: |
+excerpt: >-
   The Typestate Pattern in Rust is a way to manage objects that go through different states
   in their lifecycle. It leverages Rust's powerful type system to enforce these states and
   transitions between them, making your code safer and more predictable. Learn all about it

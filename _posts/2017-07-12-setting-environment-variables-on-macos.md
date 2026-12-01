@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-07-12 17:43:35+00:00
-excerpt: |
+excerpt: >-
   Pro Tip on setting environment variables for ANDROID_HOME and JAVA_HOME when
   you setup your development environment on a new machine
 layout: post

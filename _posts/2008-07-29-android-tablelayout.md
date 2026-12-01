@@ -1,9 +1,9 @@
 ---
 author: Nazmul Idris
 date: 2008-07-29 21:11:53+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to use the TableLayout container, which is
-  like an HTML table. The UI layout code is done in Java, not XML. A class 
+  like an HTML table. The UI layout code is done in Java, not XML. A class
   (LayoutUtils) is provided to make it easier to attach layout params to View objects.
 layout: post
 title: "Android TableLayout Tutorial"

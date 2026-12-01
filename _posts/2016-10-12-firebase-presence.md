@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2016-10-12 19:40:50+00:00
-excerpt: |
+excerpt: >-
   This tutorial will show you how to use Firebase to to build user presence
   tracking into web apps. The code for this tutorial is in GitHub.
 layout: post

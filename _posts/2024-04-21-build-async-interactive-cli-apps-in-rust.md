@@ -2,7 +2,7 @@
 title: "Build with Naz : Build interactive and non blocking CLI apps with ease in Rust using r3bl_terminal_async"
 author: Nazmul Idris
 date: 2024-04-21 15:00:00+00:00
-excerpt: |
+excerpt: >-
   The r3bl_terminal_async library lets your CLI program be asynchronous and interactive without
   blocking the main thread. Your spawned tasks can use it to concurrently write to the display
   output, pause and resume it. You can also display of colorful animated spinners ⌛🌈 for long

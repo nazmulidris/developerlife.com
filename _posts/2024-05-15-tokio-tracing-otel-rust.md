@@ -3,7 +3,7 @@ title:
   "Build with Naz : tokio tracing & OTel and how to use it in Rust"
 author: Nazmul Idris
 date: 2024-05-15 15:00:00+00:00
-excerpt: |
+excerpt: >-
   In this article, video, and repo learn how to use tokio tracing and OpenTelemetry
   (with Jaeger) in async Rust to instrument your code and collect telemetry data
   for observability.

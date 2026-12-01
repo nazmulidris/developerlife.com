@@ -2,7 +2,7 @@
 title: "Build a non-binary tree that is thread safe using Rust"
 author: Nazmul Idris
 date: 2022-02-24 14:00:00+00:00
-excerpt: |
+excerpt: >-
   This article illustrates how we can build a non-binary tree in Rust using various approaches until
   we end up with a version that is thread safe and supports parallel tree walking as well. Topics
   like interior mutability, sharing ownership, weak and strong references, custom traits for

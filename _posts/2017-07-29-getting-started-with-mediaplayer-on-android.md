@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2017-07-29 23:59:24+00:00
-excerpt: |
+excerpt: >-
   This article is an introduction on how to use Android MediaPlayer in your
   apps to playback audio 🎵
 layout: post

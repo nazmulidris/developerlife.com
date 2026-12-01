@@ -1,7 +1,7 @@
 ---
 author: Nazmul Idris
 date: 2007-11-27 17:43:45+00:00
-excerpt: |
+excerpt: >-
   What is XML? This tutorial provides a brief review of the W3C XML 1.0 Recommendation
   itself.
 layout: post

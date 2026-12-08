@@ -6,7 +6,8 @@
   - [Creating a new project using Jekyll](#creating-a-new-project-using-jekyll)
 - [I have Jekyll and Ruby installed, and want to run this project](#i-have-jekyll-and-ruby-installed-and-want-to-run-this-project)
   - [Running the site (if you already have ruby installed)](#running-the-site-if-you-already-have-ruby-installed)
-- [RSS Readers and hero-image handling](#rss-readers-and-hero-image-handling)
+- [Site Architecture (Sidebar, End-of-Post CTAs, Excerpts)](#site-architecture-sidebar-end-of-post-ctas-excerpts)
+- [Hero images (Stories vs Technical posts)](#hero-images-stories-vs-technical-posts)
 - [Customize minima theme](#customize-minima-theme)
   - [Overriding files in the base theme](#overriding-files-in-the-base-theme)
   - [How to customize syntax highlighting](#how-to-customize-syntax-highlighting)
@@ -70,20 +71,22 @@ After you clone the repo, go the `jekyll_test` folder, and
 1. Run `jekyll serve` → Builds the static site and serves it on port 4000
 1. Open `http://localhost:4000` in your browser
 
-# RSS Readers and hero-image handling
+# Site Architecture (Sidebar, End-of-Post CTAs, Excerpts)
 
-Using the `hero-image` property in the YAML header of each MD file in `_posts` folder
-doesn't work with RSS readers (feedly and Fluent RSS reader). Here is the new (preferred)
-way of adding hero images so they work w/ RSS readers.
+- **Sidebar** (`_includes/sidebar.html`, `_sass/minima/_base.scss`): Non-sticky; scrolls naturally with content.
+  - **Post pages** (`_includes/sidebar-related-posts.html`): Static build-time Liquid showing the top 8 related articles ranked by shared-category overlap + recency.
+  - **Home & non-post pages** (`_includes/sidebar-recommendations.html`, `assets/js/sidebar-recommendations.js`): Statically prefills the newest 8 articles (excluding the active category on category pages), then upgrades in-place to personalized `Recommended for you ✨` picks using `localStorage` reading history (`developerlife_reading_history`) + `/search.json`.
+- **End-of-Post CTAs** (`_data/featured_cta.yml`, `_includes/featured-bottom.html`): Category-matched R3BL product/tooling cards rendered at the bottom of posts (omitted from Home). Matching order:
+  1. Optional frontmatter override: `featured_cta: <id>`
+  2. First matching `categories` entry in `_data/featured_cta.yml` (`items:`)
+  3. `default:` fallback
+- **Post Excerpts** (`_includes/post-excerpt.html`, `_includes/post_list_item.html`): Frontmatter `excerpt: >-` supports Markdown (`markdownify`) and is automatically injected above the TOC on non-`Stories` posts as well as on Home and Category lists. Avoid duplicating the excerpt as a standalone `## Introduction` section.
 
-Instead of using this YAML "hero-image" property (key) it is better to remove it and just
-add the image directly using an img tag like so:
+See [`AGENTS.md`](AGENTS.md) for the complete authoring and category checklist.
 
-```
-``<img class="post-hero-image" src="{{ 'assets/<HERO_IMAGE_HERE>' | relative_url }}"/>
-```
+# Hero images (Stories vs Technical posts)
 
-I successfully tested this using Fluent RSS reader on `http://127.0.0.1:4000/feed.xml`.
+Technical posts are text-first with no top hero image. Only `Stories` posts use `hero-image:` in YAML frontmatter (rendered via `_includes/header-hero-image.html`). For inline diagrams inside article bodies, use standard image tags or Markdown images.
 
 # Customize minima theme
 

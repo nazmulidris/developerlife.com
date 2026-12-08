@@ -11,10 +11,7 @@ layout: post
 categories:
   - Rust
   - CS
-  - CLI
 ---
-
-<img class="post-hero-image" src="{{ 'assets/rust-non-binary-tree.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

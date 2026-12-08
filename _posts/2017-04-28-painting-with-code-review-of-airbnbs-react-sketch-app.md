@@ -8,7 +8,6 @@ excerpt: >-
   and why it matters.
 layout: post
 title: "Painting with code - review of Airbnb's React Sketch.app plugin"
-hero-image: assets/airbnb-hero.png
 categories:
   - FE
 ---

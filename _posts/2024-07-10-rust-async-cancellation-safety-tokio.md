@@ -11,12 +11,9 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - Server
   - TUI
 ---
-
-<img class="post-hero-image" src="{{ 'assets/tokio-async-cancel-safety.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

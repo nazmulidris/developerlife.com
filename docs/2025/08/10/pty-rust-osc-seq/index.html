@@ -244,9 +244,11 @@
         <!-- If a page has a hero-image defined in it, then show it here -->
 
 
-        <p><img class="post-hero-image" src="/assets/pty.png" /></p>
+        <div class="post-excerpt">
+        <p>When building Rust projects, Cargo emits hidden OSC (Operating System Command) terminal control sequences that communicate build progress to compatible terminals like WezTerm. However, capturing these sequences programmatically is surprisingly tricky - standard process pipes won’t work because Cargo only emits them when connected to a real TTY, and inheriting stdio bypasses your program entirely. This article explores how to use pseudo-terminals (PTY) with the portable-pty crate to create a virtual terminal that tricks Cargo into emitting OSC sequences while still allowing you to capture and parse them in real-time. We’ll dive into the PTY architecture, understand why blocking I/O with cloned file descriptors causes hangs, and implement a production-ready solution using a detached task pattern that processes build progress events (0-100%) as they happen, not after the build completes.</p>
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+      </div>
+        <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 <ul>
@@ -1495,466 +1497,28 @@ above.</p>
     
 </div>
 
-        
-<blockquote>
+        <aside class="featured-cta-card" aria-label="Featured R3BL tooling"><div class="featured-cta-icon">
+      <img src="/assets/r3bl-apps.svg" alt="" />
+    </div><div class="featured-cta-body">
+    <div class="featured-cta-header">
+      <h3 class="featured-cta-title">TUI apps to boost your developer productivity</h3><span class="featured-cta-badge">OPEN SOURCE · RUST TUI APPS</span></div>
+    <p class="featured-cta-desc">Run interactive git workflows with giti and edit Markdown in your terminal with edi.</p>
 
-  👀 Watch Rust 🦀 live coding videos on our <a
-  href="https://www.youtube.com/@developerlifecom">YouTube Channel</a>.
-
-  <br/>
-  <br/>
-
-  <!-- video on rust polymorphism (no playlist) -->
-  <iframe
-      src="https://www.youtube.com/embed/kYTgGtJjSro?si=XmW-_CAvCfB5e269"
-      title="YouTube video player" frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen
-      >
-  </iframe>
-
-  <br/>
-  <br/>
-
-  📦 Install our useful Rust command line apps using <code>cargo install r3bl-cmdr</code>
-  (they are from the <a href="https://github.com/r3bl-org/r3bl-open-core">r3bl-open-core</a>
-  project):
-  <ul>
-    <li>🐱<code>giti</code>: run interactive git commands with confidence in your terminal</li>
-    <li>🦜<code>edi</code>: edit Markdown with style in your terminal</li>
-  </ul>
-
-  <p>
-  <kbd>giti in action</kbd>
-  <video width="100%" controls>
-    <source src="https://github.com/nazmulidris/developerlife.com/assets/2966499/262f59d1-a95c-4af3-accf-c3d6cac6e586" type="video/mp4"/>
-  </video>
-  </p>
-
-  <p>
-  <kbd>edi in action</kbd>
-  <video width="100%" controls>
-    <source src="https://github.com/nazmulidris/developerlife.com/assets/2966499/f2c4b07d-b5a2-4f41-af7a-06d1b6660c41" type="video/mp4"/>
-  </video>
-  </p>
-
-  </blockquote>
-
-        <!--
-    Display related posts (by category)
-    More info:
-    - Tutorial - http://tinyurl.com/j5tevq7
-    - Liquid language reference - http://tinyurl.com/y9ru5msq
--->
-<div class="related-post-block">
-
-    <h3>Related Posts</h3>
-
-    <!-- Get all the related posts into the string `postsString`-->
-    
-    
-    
-
-    <!--
-        At this point `postsString` string might look like:
-        Post 3|Post 1|Post 3|Post 2|Post 1|Post 3|Post 2|
-    -->
-
-    <!-- Remove all the dupes from the `postsString` string, and split it into an array -->
-    
-
-    <ul>
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2026/08/22/to-async-or-not-to-async-rust-mcp-server/">
-                        To Async or Not to Async: Building a Rust MCP Server for rust-analyzer
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2026/07/14/build-high-performance-flat-2d-arrays-in-rust/">
-                        Build with Naz : High-Performance Flat 2D Arrays in Rust (SIMD, L1 Cache)
-                    </a>
-                </li>
-            
-        
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/11/28/rust-tls-rustls/">
-                        Build with Naz : TLS (Transport Layer Security) in Rust with tokio, rustls, CFSSL
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/11/28/rust-sqlite-diesel/">
-                        Build with Naz : Diesel ORM, SQLite, and Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/09/02/rust-lifetimes/">
-                        Build with Naz : Rust lifetimes
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/08/20/tty-linux-async-rust/">
-                        Build with Naz : Explore Linux TTY, process, signals w/ Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/07/16/pin-box-dynamic-duo/">
-                        Build with Naz : Box and Pin exploration in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/07/10/rust-async-cancellation-safety-tokio/">
-                        Build with Naz : Rust async in practice tokio::select!, actor pattern &amp; cancel safety
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/06/28/md-parser-rust-from-r3bl-tui/">
-                        Build with Naz : Markdown parser in Rust and nom from r3bl_tui
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/06/10/rust-miette-error-handling/">
-                        Build with Naz : Rust error handling with miette
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/05/28/typestate-pattern-rust/">
-                        Build with Naz : Rust typestate pattern
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/05/25/tokio-uring-exploration-rust/">
-                        Build with Naz : Linux io_uring and tokio-uring exploration with Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/05/19/effective-async-rust/">
-                        Build with Naz : Rust async, non-blocking, concurrent, parallel, event loops, graceful shutdown
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/05/15/tokio-tracing-otel-rust/">
-                        Build with Naz : tokio tracing &amp; OTel and how to use it in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/04/28/rust-polymorphism-dyn-impl-trait-objects-for-testing-and-extensibiity/">
-                        Build with Naz : Rust Polymorphism, dyn, impl, using existing traits, trait objects for testing and extensibility
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/04/21/build-async-interactive-cli-apps-in-rust/">
-                        Build with Naz : Build interactive and non blocking CLI apps with ease in Rust using r3bl_terminal_async
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/01/13/write-simple-netcat-in-rust/">
-                        Write a simple netcat client and server in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/01/13/write-simple-chat-server-in-rust/">
-                        Write a simple TCP chat server in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2023/09/22/overcome-your-fear-of-merge-conflicts/">
-                        How to overcome your fear of git merge conflicts
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2023/09/17/tuify-clap/">
-                        tuify your clap CLI apps and make them more interactive
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2023/08/28/justfile/">
-                        Use just to manage project specific commands
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2023/02/20/guide-to-nom-parsing/">
-                        Build with Naz : Comprehensive guide to nom parsing
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/08/04/rust-dsl-part-1/">
-                        Create a simple DSL for CSS like syntax for TUIs
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/03/12/rust-redux/">
-                        Write a Redux library in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/03/12/rust-tokio/">
-                        Write code using async/await in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/03/02/rust-grep-cli-app/">
-                        Build a grep CLI app in Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/02/24/rust-non-binary-tree/">
-                        Build a non-binary tree that is thread safe using Rust
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2021/11/25/ink-v3-advanced-ui-components/">
-                        Reference handbook for using Ink v3.2.0 components (w/ React, Node.js and TypeScript)
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2021/11/05/ink-v3-advanced/">
-                        Advanced guide to Ink v3.2.0 (w/ React, Node.js and TypeScript)
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2021/11/04/introduction-to-ink-v3/">
-                        Introduction to Ink v3.2.0 (w/ React, Node.js and TypeScript)
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2026/09/25/rust-reborrowing/">
-                        Rust Reborrowing, Aliasing, and Mutable References
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2025/05/19/rust-mem-latency/">
-                        Build with Naz : Rust, Memory performance &amp; latency - locality, access, allocate, cache lines
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2024/07/08/ubuntu24/">
-                        Build with Naz : Ubuntu 24.04 setup and config for dev productivity
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2022/03/30/rust-proc-macro/">
-                        Guide to Rust procedural macros
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2021/07/02/nodejs-typescript-handbook/">
-                        Node.js (v16.3.0) Handbook using TypeScript (v4.3.4)
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2019/12/02/project-loom-experiment/">
-                        Experimenting w/ Fibers in Project Loom preview
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2011/04/13/creating-asynchronous-servlets-with-tomcat-7-servlet-3-0-api/">
-                        Creating asynchronous servlets with Tomcat 7 (Servlet 3.0 API)
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2009/03/06/using-json-for-mobile-object-exchange/">
-                        Using JSON for mobile object exchange
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2008/04/21/geocoding-tutorial-accessing-google-static-maps-from-java/">
-                        Geocoding tutorial - Accessing Google Static Maps from Java
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2007/11/27/what-is-xml-an-introduction/">
-                        What is XML? An introduction
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/2000/09/20/advanced-threads/">
-                        Advanced Threads
-                    </a>
-                </li>
-            
-        
-            
-                
-                <li>
-                    <a class="post-list" href="/1998/12/01/xml-and-java-tutorial-part-1/">
-                        XML and Java Tutorial, Part 1
-                    </a>
-                </li>
-            
-        
-    </ul>
-
-</div>
-
+    <div class="featured-cta-actions">
+      <a class="featured-cta-button" href="https://crates.io/crates/r3bl-cmdr" target="_blank" rel="noopener">
+        View on crates.io →
+      </a><code class="featured-cta-cmd">cargo install r3bl-cmdr</code></div>
+  </div>
+</aside>
         <a class="u-url" href="/2025/08/10/pty-rust-osc-seq/" hidden></a>
     </div></article>
 </div>
       </main><div>
-  <section class="sidebar">
+  <section
+    class="sidebar"
+    data-post-url="/2025/08/10/pty-rust-osc-seq/"
+    data-post-categories="[&quot;Rust&quot;,&quot;CLI&quot;,&quot;Server&quot;]"
+  >
     <!-- video on intro to testing (with playlist) -->
     <!-- <iframe
       src="https://www.youtube.com/embed/videoseries?si=7gmhXY5DVYJG7OdU&amp;list=PLofhE49PEwmwLR_4Noa0dFOSPmSpIg_l8"
@@ -2064,9 +1628,51 @@ above.</p>
           </div>
         </a>
       </li> -->
-    </ul>
-
-  </section>
+    </ul><h2 class="star-us-github-heading">Related articles<span class="heading-emoji"> 📚</span></h2>
+  <ul class="sidebar-ul sidebar-related-ul">
+    <li class="sidebar-related-item">
+            <a href="/2024/08/20/tty-linux-async-rust/">
+              <p class="sidebar-related-meta">Aug 20, 2024 • #rust #cli #server</p>
+              <span class="sidebar-related-title">Build with Naz : Explore Linux TTY, process, signals w/ Rust</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2024/04/21/build-async-interactive-cli-apps-in-rust/">
+              <p class="sidebar-related-meta">Apr 21, 2024 • #rust #cli #server</p>
+              <span class="sidebar-related-title">Build with Naz : Build interactive and non blocking CLI apps with ease in Rust using r3bl_terminal_async</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2024/01/13/write-simple-netcat-in-rust/">
+              <p class="sidebar-related-meta">Jan 13, 2024 • #rust #cli #server</p>
+              <span class="sidebar-related-title">Write a simple netcat client and server in Rust</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2026/08/22/to-async-or-not-to-async-rust-mcp-server/">
+              <p class="sidebar-related-meta">Aug 22, 2026 • #rust #cc #cs</p>
+              <span class="sidebar-related-title">To Async or Not to Async: Building a Rust MCP Server for rust-analyzer</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2025/05/19/rust-mem-latency/">
+              <p class="sidebar-related-meta">May 19, 2025 • #rust #cs #server</p>
+              <span class="sidebar-related-title">Build with Naz : Rust, Memory performance &amp; latency - locality, access, allocate, cache lines</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2024/11/28/rust-tls-rustls/">
+              <p class="sidebar-related-meta">Nov 28, 2024 • #rust #server</p>
+              <span class="sidebar-related-title">Build with Naz : TLS (Transport Layer Security) in Rust with tokio, rustls, CFSSL</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2024/11/28/rust-sqlite-diesel/">
+              <p class="sidebar-related-meta">Nov 28, 2024 • #rust #server #db</p>
+              <span class="sidebar-related-title">Build with Naz : Diesel ORM, SQLite, and Rust</span>
+            </a>
+          </li><li class="sidebar-related-item">
+            <a href="/2024/09/02/rust-lifetimes/">
+              <p class="sidebar-related-meta">Sep 2, 2024 • #rust #server</p>
+              <span class="sidebar-related-title">Build with Naz : Rust lifetimes</span>
+            </a>
+          </li>
+  </ul></section>
+  <script defer src="/assets/js/sidebar-recommendations.js"></script>
 </div>
 </div><footer class="site-footer h-card">
 

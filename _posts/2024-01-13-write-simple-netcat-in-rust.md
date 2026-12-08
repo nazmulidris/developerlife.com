@@ -11,8 +11,6 @@ categories:
   - Server
 ---
 
-<img class="post-hero-image" src="{{ 'assets/netcat-hero.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Build a Swiss Army knife for networking](#build-a-swiss-army-knife-for-networking)

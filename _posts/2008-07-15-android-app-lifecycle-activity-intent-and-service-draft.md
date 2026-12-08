@@ -16,7 +16,6 @@ categories:
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Introduction](#introduction)
 - [What’s an activity?](#whats-an-activity)
   - [Service](#service)
 - [sub-Activity](#sub-activity)
@@ -30,13 +29,6 @@ categories:
 - [Source code download](#source-code-download)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Introduction
-
-This tutorial will show you how to create a sub-Activity from a calling-Activity, and process the
-results produced by the sub-Activity, if you want to do so. Also, the various ways of launching a
-sub-Activity are covered, along with the Android Activity history stack. A subclass of Activity is
-also provided that makes it trivial to launch sub-Activities and respond to results from them.
 
 ## What’s an activity?
 

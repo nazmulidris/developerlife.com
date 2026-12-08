@@ -6,7 +6,6 @@ excerpt: >-
   React and Firebase example. The starter project is on GitHub.
 layout: post
 title: "Building a real world app using React, Firebase, and Typescript"
-hero-image: assets/react-firebase-typescript-hero.png
 categories:
   - TypeScript
   - DB

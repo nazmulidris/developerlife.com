@@ -1,45 +1,63 @@
+{%- assign cta = nil -%}
+{%- assign cta_config = site.data.featured_cta -%}
 
-<blockquote>
+{%- if cta_config -%}
+  {%- if page.featured_cta -%}
+    {%- if cta_config.default and cta_config.default.id == page.featured_cta -%}
+      {%- assign cta = cta_config.default -%}
+    {%- else -%}
+      {%- for item in cta_config.items -%}
+        {%- if item.id == page.featured_cta -%}
+          {%- assign cta = item -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endif -%}
 
-  👀 Watch Rust 🦀 live coding videos on our <a
-  href="https://www.youtube.com/@developerlifecom">YouTube Channel</a>.
+  {%- if cta == nil and page.categories and page.categories.size > 0 -%}
+    {%- for item in cta_config.items -%}
+      {%- for cat in item.categories -%}
+        {%- if page.categories contains cat -%}
+          {%- assign cta = item -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if cta -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
 
-  <br/>
-  <br/>
+  {%- if cta == nil -%}
+    {%- assign cta = cta_config.default -%}
+  {%- endif -%}
+{%- endif -%}
 
-  <!-- video on rust polymorphism (no playlist) -->
-  <iframe
-      src="https://www.youtube.com/embed/kYTgGtJjSro?si=XmW-_CAvCfB5e269"
-      title="YouTube video player" frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen
-      >
-  </iframe>
+{%- if cta -%}
+<aside class="featured-cta-card" aria-label="Featured R3BL tooling">
+  {%- if cta.icon -%}
+    <div class="featured-cta-icon">
+      <img src="{{ cta.icon | relative_url }}" alt="" />
+    </div>
+  {%- endif -%}
+  <div class="featured-cta-body">
+    <div class="featured-cta-header">
+      <h3 class="featured-cta-title">{{ cta.title | escape }}</h3>
+      {%- if cta.eyebrow -%}
+        <span class="featured-cta-badge">{{ cta.eyebrow | escape }}</span>
+      {%- endif -%}
+    </div>
+    <p class="featured-cta-desc">{{ cta.description | escape }}</p>
 
-  <br/>
-  <br/>
-
-  📦 Install our useful Rust command line apps using <code>cargo install r3bl-cmdr</code>
-  (they are from the <a href="https://github.com/r3bl-org/r3bl-open-core">r3bl-open-core</a>
-  project):
-  <ul>
-    <li>🐱<code>giti</code>: run interactive git commands with confidence in your terminal</li>
-    <li>🦜<code>edi</code>: edit Markdown with style in your terminal</li>
-  </ul>
-
-  <p>
-  <kbd>giti in action</kbd>
-  <video width="100%" controls>
-    <source src="https://github.com/nazmulidris/developerlife.com/assets/2966499/262f59d1-a95c-4af3-accf-c3d6cac6e586" type="video/mp4"/>
-  </video>
-  </p>
-
-  <p>
-  <kbd>edi in action</kbd>
-  <video width="100%" controls>
-    <source src="https://github.com/nazmulidris/developerlife.com/assets/2966499/f2c4b07d-b5a2-4f41-af7a-06d1b6660c41" type="video/mp4"/>
-  </video>
-  </p>
-
-  </blockquote>
+    <div class="featured-cta-actions">
+      <a class="featured-cta-button" href="{{ cta.cta_url }}" target="_blank" rel="noopener">
+        {{ cta.cta_label | escape }} →
+      </a>
+      {%- if cta.command -%}
+        <code class="featured-cta-cmd">{{ cta.command | escape }}</code>
+      {%- endif -%}
+    </div>
+  </div>
+</aside>
+{%- endif -%}

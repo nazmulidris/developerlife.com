@@ -6,7 +6,6 @@ excerpt: >-
   apps to playback audio 🎵
 layout: post
 title: "Getting started with MediaPlayer on Android"
-hero-image: assets/android-mediaplayer-hero.png
 categories:
   - Android
 ---

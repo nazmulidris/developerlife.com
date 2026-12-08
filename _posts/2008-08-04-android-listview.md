@@ -18,21 +18,11 @@ categories:
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Introduction](#introduction)
 - [What is a ListView?](#what-is-a-listview)
 - [Be careful of the following](#be-careful-of-the-following)
 - [Example with source code](#example-with-source-code)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Introduction
-
-This tutorial will show you how to use ListView to display selectable lists of non trivial data,
-using complex cell renderers. The ListView is a selectable list. You can attach a variety of data
-models to it and load different display layouts (cell renderers). You can create your own model and
-cell renderer. This model-view combo is called an Adapter. In this tutorial, I will show you how to
-extend create your own Adapter from scratch, and create your own cell renderers from scratch as
-well.
 
 ## What is a ListView?
 

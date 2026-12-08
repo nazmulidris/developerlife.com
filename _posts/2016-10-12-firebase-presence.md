@@ -6,7 +6,6 @@ excerpt: >-
   tracking into web apps. The code for this tutorial is in GitHub.
 layout: post
 title: "Using Firebase for user presence tracking"
-hero-image: assets/firebase-presence-hero.png
 categories:
   - DB
   - Web

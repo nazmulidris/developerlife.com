@@ -129,17 +129,6 @@ iframe {
 
 // Other styling.
 
-.related-post-block {
-  $relatedPostBorder: 4pt;
-
-  border: $borderOutline dashed $modifiedBackgroundColorForBorder;
-  background-color: $modifiedBackgroundColorForHeaders;
-  padding-left: $relatedPostBorder * 2;
-  padding-right: $relatedPostBorder * 2;
-  padding-top: $relatedPostBorder;
-  padding-bottom: $relatedPostBorder;
-}
-
 .post-meta-card {
   background-color: globals.$syntaxHighlightBackgroundColor;
   border: globals.$globalBorderStyle;
@@ -243,6 +232,26 @@ iframe {
   padding-bottom: 24px;
   -webkit-animation: fadein 1s;
   animation: fadein 1s;
+}
+
+.post-excerpt {
+  margin: 0 0 22px 0;
+
+  p {
+    margin: 0;
+
+    & + p {
+      margin-top: 8px;
+    }
+  }
+}
+
+.post-list-excerpt p {
+  margin-bottom: 0;
+
+  & + p {
+    margin-top: 8px;
+  }
 }
 
 @keyframes fadein {
@@ -458,4 +467,139 @@ iframe {
   color: #e9d5ff;
   background-color: rgba(colors.$colorNeonPurple, 0.22);
   border: 1px solid rgba(colors.$colorNeonPurple, 0.45);
+}
+
+// End-of-post category-aware featured CTA card.
+.featured-cta-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: globals.$syntaxHighlightBackgroundColor;
+  border: globals.$globalBorderStyle;
+  border-radius: globals.$globalBorderRadius;
+  padding: globals.$globalPadding * 1.15;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+
+  @include globals.media-query(globals.$onPalm) {
+    flex-direction: column;
+    gap: 12px;
+    padding: globals.$globalPadding * 0.85;
+  }
+}
+
+.featured-cta-icon {
+  flex-shrink: 0;
+  padding-top: 2px;
+
+  img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+  }
+}
+
+.featured-cta-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.featured-cta-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 8px;
+}
+
+.featured-cta-title {
+  font-family: globals.$headingFontFamily;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+  background-image: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  animation: none;
+  margin: 0;
+  letter-spacing: 0.3pt;
+}
+
+.featured-cta-badge {
+  display: inline-block;
+  font-family: globals.$codeFontFamily;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.7rem;
+  border-radius: 9999px;
+  line-height: 1.25;
+  white-space: nowrap;
+  color: color.adjust(colors.$colorParrotYellow, $lightness: 25%);
+  background-image: linear-gradient(
+    135deg,
+    rgba(30, 80, 50, 0.65),
+    rgba(20, 75, 75, 0.65),
+    rgba(40, 95, 60, 0.65),
+    rgba(30, 80, 50, 0.65)
+  );
+  border: none;
+}
+
+.featured-cta-desc {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: colors.$textColor;
+  margin: 0 0 14px 0;
+}
+
+.featured-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.featured-cta-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(colors.$brandColor, 0.5);
+  color: #fff;
+  font-family: globals.$baseFontFamily;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: none;
+
+  &:visited {
+    color: #fff;
+  }
+
+  &:hover,
+  &:focus,
+  &:active {
+    color: #fff;
+    background: linear-gradient(
+      29deg,
+      rgba(179, 43, 213, 0.28) 0%,
+      rgba(218, 60, 142, 0.28) 100%
+    );
+    border-color: rgba(218, 60, 142, 0.55);
+  }
+}
+
+.featured-cta-cmd {
+  font-size: 0.85rem;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: colors.$textColor;
 }

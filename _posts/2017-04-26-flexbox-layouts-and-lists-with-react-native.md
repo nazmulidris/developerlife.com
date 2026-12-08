@@ -6,7 +6,6 @@ excerpt: >-
   you how to take a wireframe and compose React Native components out of it. The code
   for this tutorial is on GitHub.
 layout: post
-hero-image: assets/flexbox-layout-hero.png
 title: "Flexbox layouts and lists with React Native"
 categories:
   - Android

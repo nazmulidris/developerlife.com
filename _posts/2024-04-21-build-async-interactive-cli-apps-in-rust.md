@@ -15,8 +15,6 @@ categories:
   - Server
 ---
 
-<img class="post-hero-image" src="{{ 'assets/r3bl_terminal_async-hero.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Why use this crate](#why-use-this-crate)

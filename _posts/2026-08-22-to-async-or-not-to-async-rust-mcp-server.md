@@ -12,7 +12,6 @@ excerpt: >-
 layout: post
 categories:
     - Rust
-    - CLI
     - CC
     - CS
     - Server

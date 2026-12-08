@@ -13,8 +13,6 @@ categories:
   - React
 ---
 
-<img class="post-hero-image" src="{{ 'assets/chrome-extension.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Introduction](#introduction)
@@ -22,7 +20,6 @@ categories:
 - [Step 2: Build and load the Chrome Extension](#step-2-build-and-load-the-chrome-extension)
 - [Step 3: Add functionality](#step-3-add-functionality)
 - [Step 4: Publish it](#step-4-publish-it)
-- [Next steps: Contribute to the Shortlink project](#next-steps-contribute-to-the-shortlink-project)
 
 <!-- /TOC -->
 
@@ -201,16 +198,3 @@ to the Chrome Web Store.
 As part of publishing a version you have to provide justification for why
 you are requesting the permissions that you are. The fewer the permissions that you use, the better
 for the end user, and also for the review process to take less time.
-
-## Next steps: Contribute to the Shortlink project
-<a id="markdown-next-steps%3A-contribute-to-the-shortlink-project" name="next-steps%3A-contribute-to-the-shortlink-project"></a>
-
-> 🚀 Please star and fork / clone the [Shortlink repo](https://github.com/r3bl-org/shortlink) 🌟
-> Install the
-> [Chrome Extension](https://chrome.google.com/webstore/detail/r3bl-shortlink/ffhfkgcfbjoadmhdmdcmigopbfkddial?hl=en-US&gl=US)
-> 🛠️
-
-If you would like to get involved in an open source project and like Chrome extensions, please feel
-free to contribute to the [Shortlink repo](https://github.com/r3bl-org/shortlink/issues). There are
-a lot of small features that need to be added. And they can be a nice stepping stone into the world
-of open source contribution 🎉.

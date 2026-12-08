@@ -1,0 +1,12 @@
+{%- unless page.categories contains "Stories" -%}
+  {%- assign excerpt_plain = page.excerpt | strip_html | normalize_whitespace -%}
+  {%- if excerpt_plain != "" -%}
+    {%- assign excerpt_prefix = excerpt_plain | slice: 0, 50 -%}
+    {%- assign content_lead = content | strip_html | normalize_whitespace | slice: 0, 120 -%}
+    {%- unless excerpt_prefix.size >= 20 and content_lead contains excerpt_prefix -%}
+      <div class="post-excerpt">
+        {{ page.excerpt | markdownify }}
+      </div>
+    {%- endunless -%}
+  {%- endif -%}
+{%- endunless -%}

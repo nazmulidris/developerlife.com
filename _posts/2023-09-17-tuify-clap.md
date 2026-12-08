@@ -11,8 +11,6 @@ categories:
   - CLI
 ---
 
-<img class="post-hero-image" src="{{ 'assets/tuify-clap-hero.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Introduction](#introduction)

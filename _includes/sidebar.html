@@ -1,5 +1,11 @@
 <div>
-  <section class="sidebar">
+  <section
+    class="sidebar"
+    {%- if page.layout == "post" %}
+    data-post-url="{{ page.url | relative_url }}"
+    data-post-categories="{{ page.categories | jsonify | escape }}"
+    {%- endif %}
+  >
     <!-- video on intro to testing (with playlist) -->
     <!-- <iframe
       src="https://www.youtube.com/embed/videoseries?si=7gmhXY5DVYJG7OdU&amp;list=PLofhE49PEwmwLR_4Noa0dFOSPmSpIg_l8"
@@ -111,5 +117,12 @@
       </li> -->
     </ul>
 
+    {%- if page.layout == "post" -%}
+      {%- include sidebar-related-posts.html -%}
+    {%- else -%}
+      {%- include sidebar-recommendations.html -%}
+    {%- endif -%}
+
   </section>
+  <script defer src="{{ '/assets/js/sidebar-recommendations.js' | relative_url }}"></script>
 </div>

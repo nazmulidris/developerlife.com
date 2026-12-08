@@ -1,0 +1,86 @@
+{%- assign limit = 8 -%}
+{%- assign shown = 0 -%}
+{%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+{%- assign is_fallback = false -%}
+
+{%- capture related_items -%}
+  {%- if page.categories and page.categories.size > 0 -%}
+    {%- assign max_matches = page.categories.size -%}
+    {%- for target_matches in (1..max_matches) reversed -%}
+      {%- for post in site.posts -%}
+        {%- if shown >= limit -%}
+          {%- break -%}
+        {%- endif -%}
+        {%- if post.url == page.url -%}
+          {%- continue -%}
+        {%- endif -%}
+        {%- assign shared = 0 -%}
+        {%- for cat in page.categories -%}
+          {%- if post.categories contains cat -%}
+            {%- assign shared = shared | plus: 1 -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- if shared == target_matches -%}
+          <li class="sidebar-related-item">
+            <a href="{{ post.url | relative_url }}">
+              <p class="sidebar-related-meta">
+                {{- post.date | date: date_format -}}
+                {%- if post.categories and post.categories.size > 0 -%}
+                  {{- " • " -}}
+                  {%- for cat in post.categories limit: 3 -%}
+                    #{{ cat | slugify }}{%- unless forloop.last -%}{{ " " }}{%- endunless -%}
+                  {%- endfor -%}
+                {%- endif -%}
+              </p>
+              <span class="sidebar-related-title">{{ post.title | escape }}</span>
+            </a>
+          </li>
+          {%- assign shown = shown | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if shown >= limit -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+
+  {%- if shown == 0 -%}
+    {%- assign is_fallback = true -%}
+    {%- for post in site.posts -%}
+      {%- if shown >= limit -%}
+        {%- break -%}
+      {%- endif -%}
+      {%- if post.url == page.url -%}
+        {%- continue -%}
+      {%- endif -%}
+      <li class="sidebar-related-item">
+        <a href="{{ post.url | relative_url }}">
+          <p class="sidebar-related-meta">
+            {{- post.date | date: date_format -}}
+            {%- if post.categories and post.categories.size > 0 -%}
+              {{- " • " -}}
+              {%- for cat in post.categories limit: 3 -%}
+                #{{ cat | slugify }}{%- unless forloop.last -%}{{ " " }}{%- endunless -%}
+              {%- endfor -%}
+            {%- endif -%}
+          </p>
+          <span class="sidebar-related-title">{{ post.title | escape }}</span>
+        </a>
+      </li>
+      {%- assign shown = shown | plus: 1 -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endcapture -%}
+
+{%- if shown > 0 -%}
+  <h2 class="star-us-github-heading">
+    {%- if is_fallback -%}
+      Recent articles<span class="heading-emoji"> 📝</span>
+    {%- else -%}
+      Related articles<span class="heading-emoji"> 📚</span>
+    {%- endif -%}
+  </h2>
+  <ul class="sidebar-ul sidebar-related-ul">
+    {{ related_items }}
+  </ul>
+{%- endif -%}

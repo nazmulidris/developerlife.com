@@ -11,11 +11,8 @@ layout: post
 categories:
   - Rust
   - MP
-  - CLI
   - TUI
 ---
-
-<img class="post-hero-image" src="{{ 'assets/rust-dsl.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

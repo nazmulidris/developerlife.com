@@ -20,20 +20,10 @@ categories:
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Introduction](#introduction)
 - [What is the EDT or main thread?](#what-is-the-edt-or-main-thread)
 - [Strategies](#strategies)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Introduction
-
-Android applications run in a native Linux process, in the underlying Linux OS. This process houses
-activities (screens), widgets, and services (non visual long running application parts). When
-working with Android apps, it is important to remember to keep long running code running in threads
-that are not tied to the main thread or event dispatch thread, in order to get an “application not
-responding” error. A common mistake that is made is long running tasks are performed in this
-EDT/main thread, and this leads to lots of application failures.
 
 ## What is the EDT or main thread?
 

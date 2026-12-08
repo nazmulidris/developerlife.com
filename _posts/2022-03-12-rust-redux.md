@@ -9,13 +9,10 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - TUI
   - CC
   - State
 ---
-
-<img class="post-hero-image" src="{{ 'assets/rust-redux.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

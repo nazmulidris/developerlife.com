@@ -18,7 +18,6 @@ categories:
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Introduction](#introduction)
 - [Tweening and frame-by-frame](#tweening-and-frame-by-frame)
   - [Tweening](#tweening)
   - [One offs - not applicable to all Views, just specific widget classes](#one-offs---not-applicable-to-all-views-just-specific-widget-classes)
@@ -32,15 +31,6 @@ categories:
   - [View animation](#view-animation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Introduction
-
-This tutorial is an introduction to the built in animation frameworks that are part of the Android
-UI library. Without writing any animation/drawing code, you can do 2 types of animations - layout
-transitions that affect ViewGroups, and sequences inside a View. You can also do frame by frame
-animation, but this tutorial will not cover that. The basics covered here affect layout transitions,
-and animation of a View itself, using tweening animation, which includes each of the following
-effects (or any combination) - Alpha, Rotate, Scale, and Translate.
 
 ## Tweening and frame-by-frame
 

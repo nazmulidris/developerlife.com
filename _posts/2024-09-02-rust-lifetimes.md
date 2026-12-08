@@ -11,11 +11,8 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - Server
 ---
-
-<img class="post-hero-image" src="{{ 'assets/lifetimes.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

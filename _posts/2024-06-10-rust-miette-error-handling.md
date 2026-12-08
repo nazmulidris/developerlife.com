@@ -10,15 +10,11 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - Server
 ---
 
-<img class="post-hero-image" src="{{ 'assets/rust-miette.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
-- [Introduction](#introduction)
 - [Rust error handling primer](#rust-error-handling-primer)
 - [More resources on Rust error handling](#more-resources-on-rust-error-handling)
 - [YouTube video for this article](#youtube-video-for-this-article)
@@ -29,14 +25,6 @@ categories:
 - [Build with Naz video series on developerlife.com YouTube channel](#build-with-naz-video-series-on-developerlifecom-youtube-channel)
 
 <!-- /TOC -->
-
-## Introduction
-<a id="markdown-introduction" name="introduction"></a>
-
-miette is an excellent crate that can make error handling in Rust powerful, flexible,
-and easy to use. It provides a way to create custom error types, add context to errors,
-and display errors in a user-friendly way. In this article, video, and repo, we'll
-explore how to use miette to improve error handling in your Rust applications.
 
 ## Rust error handling primer
 <a id="markdown-rust-error-handling-primer" name="rust-error-handling-primer"></a>

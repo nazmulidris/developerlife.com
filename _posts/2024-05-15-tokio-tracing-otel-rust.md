@@ -10,11 +10,8 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - Server
 ---
-
-<img class="post-hero-image" src="{{ 'assets/tracing_otel_rust.svg' | relative_url }}"/>
 
 <!-- TOC -->
 
@@ -25,12 +22,6 @@ categories:
 - [Build with Naz video series on developerlife.com YouTube channel](#build-with-naz-video-series-on-developerlifecom-youtube-channel)
 
 <!-- /TOC -->
-
-## Introduction
-
-In this article, video, and repo learn how to use tokio tracing and OpenTelemetry
-(with Jaeger) in async Rust to instrument your code and collect telemetry data
-for observability.
 
 ## Why use observability in async Rust?
 <a id="markdown-why-use-observability-in-async-rust%3F" name="why-use-observability-in-async-rust%3F"></a>

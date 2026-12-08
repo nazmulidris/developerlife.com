@@ -6,7 +6,6 @@ excerpt: >-
   for mobile app development on Android and iOS. It focuses on Flexbox layouts, Navigation,
   and cross platform considerations. The code for this tutorials is in GitHub.
 layout: post
-hero-image: assets/rn-hero.png
 title: "Getting started with React Native"
 categories:
   - Android

@@ -11,16 +11,12 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - Server
   - TUI
 ---
 
-<img class="post-hero-image" src="{{ 'assets/box-and-pin.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
-- [Introduction](#introduction)
 - [Why do we need both Box and Pin?](#why-do-we-need-both-box-and-pin)
 - [Formatting pointers](#formatting-pointers)
 - [What is a smart pointer?](#what-is-a-smart-pointer)
@@ -33,15 +29,6 @@ categories:
 - [Build with Naz video series on developerlife.com YouTube channel](#build-with-naz-video-series-on-developerlifecom-youtube-channel)
 
 <!-- /TOC -->
-
-## Introduction
-<a id="markdown-introduction" name="introduction"></a>
-
-This tutorial, video, and repo are a deep dive into Rust `Pin` and `Box` types, along with
-concepts of ownership and borrowing. We will also cover a lot of background information on
-the concepts of operating system process, memory allocation and access, stack, and heap.
-The examples we create are designed to demonstrate  the different semantics around the use
-of boxes and pinned boxes in Rust.
 
 ## Why do we need both Box and Pin?
 <a id="markdown-why-do-we-need-both-box-and-pin%3F" name="why-do-we-need-both-box-and-pin%3F"></a>

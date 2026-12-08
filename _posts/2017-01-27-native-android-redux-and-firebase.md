@@ -9,7 +9,6 @@ excerpt: >-
   real-world app. The code for this tutorial is in GitHub.
 layout: post
 title: "Android, Redux, Firebase Auth & Database, and Material Design"
-hero-image: assets/and-redux-hero.png
 categories:
   - Android
   - DB

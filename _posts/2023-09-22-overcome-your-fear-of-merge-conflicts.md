@@ -10,8 +10,6 @@ categories:
   - CLI
 ---
 
-<img class="post-hero-image" src="{{ 'assets/git-merge-conflict-hero.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Introduction](#introduction)

@@ -14,8 +14,6 @@ categories:
   - MP
 ---
 
-<img class="post-hero-image" src="{{ 'assets/rust-proc-macro.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [What are procedural macros](#what-are-procedural-macros)

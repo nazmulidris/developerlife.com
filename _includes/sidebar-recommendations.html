@@ -1,0 +1,50 @@
+{%- assign limit = 8 -%}
+{%- assign shown = 0 -%}
+{%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+
+<div
+  id="sidebar-recommendations"
+  data-search-url="{{ '/search.json' | relative_url }}"
+  {%- if page.category %} data-exclude-category="{{ page.category | escape }}"{% endif -%}
+>
+  <div class="sidebar-section-header">
+    <h2 class="star-us-github-heading" id="sidebar-recommendations-heading">
+      Recent articles<span class="heading-emoji"> 📝</span>
+    </h2>
+    <button
+      type="button"
+      id="sidebar-clear-history"
+      class="sidebar-clear-btn"
+      title="Clear reading history"
+      hidden
+    >
+      clear
+    </button>
+  </div>
+
+  <ul class="sidebar-ul sidebar-related-ul" id="sidebar-recommendations-list">
+    {%- for post in site.posts -%}
+      {%- if shown >= limit -%}
+        {%- break -%}
+      {%- endif -%}
+      {%- if page.category and post.categories contains page.category -%}
+        {%- continue -%}
+      {%- endif -%}
+      <li class="sidebar-related-item">
+        <a href="{{ post.url | relative_url }}">
+          <p class="sidebar-related-meta">
+            {{- post.date | date: date_format -}}
+            {%- if post.categories and post.categories.size > 0 -%}
+              {{- " • " -}}
+              {%- for cat in post.categories limit: 3 -%}
+                #{{ cat | slugify }}{%- unless forloop.last -%}{{ " " }}{%- endunless -%}
+              {%- endfor -%}
+            {%- endif -%}
+          </p>
+          <span class="sidebar-related-title">{{ post.title | escape }}</span>
+        </a>
+      </li>
+      {%- assign shown = shown | plus: 1 -%}
+    {%- endfor -%}
+  </ul>
+</div>

@@ -7,7 +7,6 @@ excerpt: >-
   and Firebase. The code for this tutorial is on GitHub.
 layout: post
 title: "Redux, React Navigation, and React Native"
-hero-image: assets/redux-hero.png
 categories:
   - DB
   - FE

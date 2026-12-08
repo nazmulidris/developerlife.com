@@ -9,12 +9,9 @@ excerpt: >-
 layout: post
 categories:
   - Rust
-  - CLI
   - TUI
   - CC
 ---
-
-<img class="post-hero-image" src="{{ 'assets/rust-tokio-3.svg' | relative_url }}"/>
 
 <!-- TOC -->
 

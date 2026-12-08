@@ -4,12 +4,12 @@ author: Nazmul Idris
 date: 2024-08-20 15:00:00+00:00
 excerpt: >-
     This article, along with related videos and the repository, explores Linux TTY, shells,
-    processes, sessions, jobs, PTYs, signals, and more using Rust. It explains /dev/tty and
-    describes how terminal libraries like crossterm and termion build on top of stdio
-    and /dev/tty. The article provides examples of using Rust to send and receive POSIX
+    processes, sessions, jobs, PTYs, signals, and more using Rust. It explains `/dev/tty` and
+    describes how terminal libraries like `crossterm` and `termion` build on top of `stdio`
+    and `/dev/tty`. The article provides examples of using Rust to send and receive POSIX
     signals, communicate with processes via IPC, and spawn processes. Additionally, it
     includes examples of using PTY in Linux and controlling external commands (such as
-    binaries like bash) using asynchronous Rust.
+    binaries like `bash`) using asynchronous Rust.
 layout: post
 categories:
   - Rust
@@ -18,11 +18,8 @@ categories:
   - TUI
 ---
 
-<img class="post-hero-image" src="{{ 'assets/linux-tty-proc-async-rust.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
-- [Introduction](#introduction)
 - [Prerequisite](#prerequisite)
 - [GitHub repo for this article](#github-repo-for-this-article)
 - [Related YouTube videos for this article](#related-youtube-videos-for-this-article)
@@ -65,17 +62,6 @@ categories:
 - [Build with Naz video series on developerlife.com YouTube channel](#build-with-naz-video-series-on-developerlifecom-youtube-channel)
 
 <!-- /TOC -->
-
-## Introduction
-<a id="markdown-introduction" name="introduction"></a>
-
-This article, along with related videos and the repository, explores Linux TTY, shells,
-processes, sessions, jobs, PTYs, signals, and more using Rust. It explains `/dev/tty` and
-describes how terminal libraries like `crossterm` and `termion` build on top of `stdio`
-and `/dev/tty`. The article provides examples of using Rust to send and receive POSIX
-signals, communicate with processes via IPC, and spawn processes. Additionally, it
-includes examples of using PTY in Linux and controlling external commands (such as
-binaries like `bash`) using asynchronous Rust.
 
 ## Prerequisite
 <a id="markdown-prerequisite" name="prerequisite"></a>

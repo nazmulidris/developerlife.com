@@ -10,7 +10,6 @@ layout: post
 categories:
     - Rust
     - CS
-    - CLI
 ---
 
 <!-- cspell:words Vecs mktoc flatline Amdahl's bitshift bitshifts memmoves memset -->

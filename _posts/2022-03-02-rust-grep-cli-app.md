@@ -16,8 +16,6 @@ categories:
   - CLI
 ---
 
-<img class="post-hero-image" src="{{ 'assets/rust-grep-cli-app.svg' | relative_url }}"/>
-
 <!-- TOC -->
 
 - [Introduction](#introduction)

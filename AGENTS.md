@@ -45,3 +45,12 @@
 - **Hero images**: Technical posts are text-first (no top hero image). Only `Stories` posts use `hero-image:` frontmatter (`_includes/header-hero-image.html`).
 - **Categories**: Use exact keys defined in `category/*.html`: `AI-LLM`, `Android`, `CC`, `CLI`, `CS`, `DB`, `DI`, `FE`, `Hardware`, `IJ`, `KT`, `Linux`, `MP`, `Misc`, `Node`, `Productivity`, `RN`, `React`, `Rust`, `Server`, `State`, `Stories`, `TDD`, `TUI`, `TypeScript`, `Web`.
 - Tag `CLI` **only** on posts actually about CLI/terminal apps, shells, PTY/TTY, or command-line tools (not general Rust language/server posts).
+- Keep TOC entries synced whenever adding, removing, or renaming post sections.
+- Do not globally hide/strip `.post-hero-image` — mid-article technical diagrams reuse it in legacy posts (e.g., `_posts/2022-02-24-rust-non-binary-tree.md`).
+
+### Styling & Implementation Guardrails
+- **Card/button hover**: Override global `_sass/links.scss` neon-teal `a:hover` on cards and CTA buttons — keep `#fff` text (`transition: none`) and highlight only with the purple/pink hover gradient.
+- **Headings inside cards**: `_sass/animated-text-bg-color.scss` applies animated red gradient `background-clip: text; color: transparent;` to all `h1–h6`. Any heading inside a card must explicitly reset `background-image: none; -webkit-background-clip: border-box; background-clip: border-box; color: #fff; animation: none;`.
+- **CTA placement & pills**: Keep product CTAs at the bottom of posts only (never top-of-post above the fold). Pill badges convey trust + artifact type (`OPEN SOURCE · ...` rather than repeating the title); open-source pills match `.category` chip colors (muted green/teal gradient + warm pale-yellow text, no neon border); closed-source pills can use `.pill-closed-source` (purple).
+- **Excerpt typography**: Inherit full `13pt` body font size and `$textColor` (no shrinking, dimming, or left accent border bars).
+- **`/search.json` JS consumers**: `search.json` titles are Liquid-escaped (`&amp;`, `&#39;`). Always decode HTML entities via `DOMParser` and assign via `textContent` (never raw `innerHTML` or un-decoded strings).

@@ -47,7 +47,7 @@ introduction to Vue.
 
 ## Starter project repo
 
-Here's a [<i class="fab fa-github"></i> GitHub repo](https://github.com/nazmulidris/vue_webpack)
+Here's a [{% include icons/github.svg %} GitHub repo](https://github.com/nazmulidris/vue_webpack)
 that I created as the end result of going thru this tutorial. This project can be used as a starter
 project that is built using `vue-cli-3` which allows for the use of Webpack, Vue, Vuetify (Material
 Design), and Electron (along w/ `lodash`, and `axios`).
@@ -288,4 +288,4 @@ However, in the code you could also have done something like this:
 ## Get the code
 
 You can get the code used in this tutorial in the
-[<i class="fab fa-github"></i> vue_webpack](https://github.com/nazmulidris/vue_webpack) GiHub repo.
+[{% include icons/github.svg %} vue_webpack](https://github.com/nazmulidris/vue_webpack) GiHub repo.

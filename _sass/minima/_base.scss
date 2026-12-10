@@ -17,8 +17,16 @@
 
 @use "sass:math";
 @use "sass:color";
+@use "sass:meta";
 @use "../colors";
 @use "../globals";
+
+:root {
+  --font-base: #{meta.inspect(globals.$baseFontFamily)};
+  --font-heading: #{meta.inspect(globals.$headingFontFamily)};
+  --font-special-heading: #{meta.inspect(globals.$specialHeadingFontFamily)};
+  --font-code: #{meta.inspect(globals.$codeFontFamily)};
+}
 
 /**
  * Reset some basic elements
@@ -262,7 +270,7 @@ blockquote {
 }
 
 .p-tag {
-  font-family: "Victor Mono Bold", "JetbrainsMono-ExtraBold", monospace;
+  font-family: globals.$codeFontFamily;
   font-size: 0.625rem;
   text-transform: uppercase;
   color: #a0a1a6;
@@ -279,7 +287,7 @@ blockquote {
 }
 
 .sidebar-h3 code {
-  font-family: "Victor Mono Bold", "JetbrainsMono-Regular", monospace;
+  font-family: globals.$codeFontFamily;
   font-size: 0.65rem;
   border: none;
   padding: 0;
@@ -316,7 +324,7 @@ blockquote {
   background: none;
   border: none;
   padding: 0;
-  font-family: "Victor Mono Bold", "JetbrainsMono-ExtraBold", monospace;
+  font-family: globals.$codeFontFamily;
   font-size: 0.625rem;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.35);
@@ -371,7 +379,7 @@ blockquote {
 }
 
 .sidebar-related-meta {
-  font-family: "Victor Mono Bold", "JetbrainsMono-ExtraBold", monospace;
+  font-family: globals.$codeFontFamily;
   font-size: 0.625rem;
   text-transform: uppercase;
   color: #a0a1a6;
@@ -410,6 +418,23 @@ blockquote {
   // padding-right: 5px;
   vertical-align: text-top;
   fill: currentColor;
+}
+
+.inline-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+h1 .inline-icon,
+h2 .inline-icon,
+h3 .inline-icon,
+h4 .inline-icon,
+h5 .inline-icon,
+h6 .inline-icon {
+  fill: #ee6352;
 }
 
 .social-media-list {

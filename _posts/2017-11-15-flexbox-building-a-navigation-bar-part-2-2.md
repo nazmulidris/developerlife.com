@@ -25,7 +25,7 @@ categories:
     - [Notes on the code](#notes-on-the-code)
   - [Screen width larger than 600px](#screen-width-larger-than-600px)
   - [Things to note](#things-to-note)
-  - [<i class="fas fa-exclamation-circle"></i> Add this for Chrome](#i-classfas-fa-exclamation-circlei-add-this-for-chrome)
+  - [{% include icons/exclamation-circle.svg %} Add this for Chrome](#add-this-for-chrome)
 - [CSS Grid](#css-grid)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -156,10 +156,10 @@ li a:hover {
 
 - There is a `header-container`, which is a **flex container.**
   - The browser knows that it’s a flex container, because it’s `display` is set to `flex`.
-  - `flex-direction` is set to `column` (<i class="fas fa-long-arrow-alt-down"/>), which
+  - `flex-direction` is set to `column` ({% include icons/long-arrow-alt-down.svg %}), which
     means
-    1. `main-axis` is `vertical` (<i class="fas fa-arrows-alt-v"/>)
-    1. `cross-axis` is `horizontal` (<i class="fas fa-arrows-alt-h"/>)
+    1. `main-axis` is `vertical` ({% include icons/arrows-alt-v.svg %})
+    1. `cross-axis` is `horizontal` ({% include icons/arrows-alt-h.svg %})
 - Then there is a bunch of extra styling below that, which is not Flexbox.
 
 ![]( {{'assets/flexbox-navbar-6.png' | relative_url}} )
@@ -236,7 +236,8 @@ header ul li {
 }
 ```
 
-### <i class="fas fa-exclamation-circle"></i> Add this for Chrome
+### {% include icons/exclamation-circle.svg %} Add this for Chrome
+{: #add-this-for-chrome}
 
 If you want the media queries to show up properly in Chrome, add this `meta-data` tag to
 the head element of your HTML document. If you don’t do this, then your HTML will not be

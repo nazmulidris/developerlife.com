@@ -54,7 +54,7 @@ production-grade reality that delivers genuine value.
 ## What I'm Building at R3BL
 
 <!-- prettier-ignore-start -->
-<pre style="border: none; background: transparent; padding: 0;"><span style="color: #FD2F53; background: linear-gradient(90deg, #FD2F53, #057FF1); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; font-family: monospace; font-weight: bold; line-height: 1.2;">
+<pre class="ascii-art-banner"><span>
 ██████╗  ██████╗  ██████╗
 ██╔══██╗██╔═══██╗██╔════╝
 ██████╔╝██║   ██║██║
